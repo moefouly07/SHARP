@@ -1,0 +1,1704 @@
+2026-04-13 02:11:50,240 [INFO] ============================================================
+2026-04-13 02:11:50,241 [INFO] بدء التشغيل الأسبوعي - 2026-W15
+2026-04-13 02:11:50,241 [INFO] ============================================================
+2026-04-13 02:11:50,242 [INFO] 🔍 التحقق من البيئة...
+2026-04-13 02:11:50,242 [INFO]   ✅ config.py
+2026-04-13 02:11:50,242 [INFO]   ✅ data_fetcher.py
+2026-04-13 02:11:50,243 [INFO]   ✅ feature_engineer.py
+2026-04-13 02:11:50,243 [INFO]   ✅ predictor.py
+2026-04-13 02:11:50,243 [INFO]   ✅ model.py
+2026-04-13 02:11:50,244 [INFO]   ✅ main.py
+2026-04-13 02:11:50,244 [INFO]   ✅ backtester.py
+2026-04-13 02:12:02,301 [INFO] ✅ البيئة جاهزة
+2026-04-13 02:12:02,302 [INFO] 
+▶️ بدء: نسخ احتياطي للموديلات
+2026-04-13 02:12:02,302 [INFO] 
+2026-04-13 02:12:02,302 [INFO] ==================================================
+2026-04-13 02:12:02,303 [INFO] 💾 الخطوة 1: نسخ احتياطي للموديلات
+2026-04-13 02:12:02,303 [INFO] ==================================================
+2026-04-13 02:12:02,310 [INFO]   📋 نسخ: nba_model.pkl
+2026-04-13 02:12:02,310 [INFO] ✅ تم نسخ 1 ملف إلى D:\SHARP\backups\models_2026-04-13
+2026-04-13 02:12:02,311 [INFO] 
+▶️ بدء: جلب البيانات التاريخية
+2026-04-13 02:12:02,313 [INFO] 
+2026-04-13 02:12:02,313 [INFO] ==================================================
+2026-04-13 02:12:02,313 [INFO] 📥 الخطوة 2: جلب البيانات التاريخية
+2026-04-13 02:12:02,314 [INFO] ==================================================
+2026-04-13 02:12:02,651 [ERROR] ❌ خطأ في جلب البيانات: cannot import name 'DataFetcher' from 'data_fetcher' (D:\SHARP\data_fetcher.py)
+2026-04-13 02:12:02,651 [INFO] 
+▶️ بدء: هندسة الخصائص
+2026-04-13 02:12:02,651 [INFO] 
+2026-04-13 02:12:02,651 [INFO] ==================================================
+2026-04-13 02:12:02,652 [INFO] ⚙️ الخطوة 3: إعادة هندسة الخصائص الشاملة
+2026-04-13 02:12:02,652 [INFO] ==================================================
+2026-04-13 02:12:36,125 [INFO] ✅ تم هندسة الخصائص
+2026-04-13 02:12:36,126 [INFO] 
+▶️ بدء: إعادة تدريب الموديل
+2026-04-13 02:12:36,126 [INFO] 
+2026-04-13 02:12:36,126 [INFO] ==================================================
+2026-04-13 02:12:36,126 [INFO] 🧠 الخطوة 4: إعادة تدريب الموديل
+2026-04-13 02:12:36,127 [INFO] ==================================================
+2026-04-13 02:12:38,505 [INFO] محاولة بديلة: cannot import name 'Model' from 'model' (D:\SHARP\model.py)
+2026-04-13 02:12:38,505 [INFO] تشغيل model.py مباشرة...
+2026-04-13 02:14:14,890 [INFO] eatures: 80
+Training data: 4780 games
+Test data: 1195 games
+
+Starting model training...
+
+Training XGBoost...
+   + CV Accuracy: 0.6226 (Â±0.0248)
+Training LightGBM...
+   + CV Accuracy: 0.6266 (Â±0.0279)
+Training RandomForest...
+   + CV Accuracy: 0.6317 (Â±0.0194)
+Training GradientBoosting...
+   + CV Accuracy: 0.6088 (Â±0.0315)
+Training LogisticRegression...
+   + CV Accuracy: 0.6332 (Â±0.0341)
+
+Best model: LogisticRegression
+
+Evaluating models on test data...
+
+XGBoost:
+   Accuracy: 0.6460
+   Log Loss: 0.6220
+   AUC: 0.7099
+
+LightGBM:
+   Accuracy: 0.6427
+   Log Loss: 0.6293
+   AUC: 0.6982
+
+RandomForest:
+   Accuracy: 0.6711
+   Log Loss: 0.6059
+   AUC: 0.7320
+
+GradientBoosting:
+   Accuracy: 0.6552
+   Log Loss: 0.6208
+   AUC: 0.7066
+
+LogisticRegression:
+   Accuracy: 0.6711
+   Log Loss: 0.6014
+   AUC: 0.7339
+
+Model saved to D:\SHARP\models\nba_model.pkl
+
+==================================================
+[OK] Training completed successfully!
+==================================================
+
+2026-04-13 02:14:14,891 [INFO] ✅ تم تدريب الموديل
+2026-04-13 02:14:14,891 [INFO] 
+▶️ بدء: اختبار الأداء
+2026-04-13 02:14:14,891 [INFO] 
+2026-04-13 02:14:14,891 [INFO] ==================================================
+2026-04-13 02:14:14,892 [INFO] 📊 الخطوة 5: اختبار الأداء (Backtesting)
+2026-04-13 02:14:14,892 [INFO] ==================================================
+2026-04-13 02:14:15,706 [INFO] تشغيل backtester.py مباشرة... (cannot import name 'Backtester' from 'backtester' (D:\SHARP\backtester.py))
+2026-04-13 02:29:15,859 [WARNING] ⚠️ مشكلة في الباكتست: Command '['D:\\SHARP\\.venv\\Scripts\\python.exe', 'D:\\SHARP\\backtester.py']' timed out after 900 seconds
+2026-04-13 02:29:15,860 [INFO] 
+▶️ بدء: تقييم التوقعات
+2026-04-13 02:29:15,860 [INFO] 
+2026-04-13 02:29:15,860 [INFO] ==================================================
+2026-04-13 02:29:15,861 [INFO] 🎯 الخطوة 6: تقييم دقة التوقعات السابقة
+2026-04-13 02:29:15,861 [INFO] ==================================================
+2026-04-13 02:29:17,322 [INFO] s: 118
+
+Average Accuracy:   63.76% (Â±4.59%)
+Average Log Loss:   0.6381
+Average Brier Score:0.2230
+Average AUC:        0.6841
+
+Windows above 60% accuracy: 87 / 118
+Windows above 65% accuracy: 51 / 118
+Windows above 70% accuracy: 10 / 118
+
+============================================================
+ Top 5 Best Windows (by accuracy)
+============================================================
+ window  accuracy  log_loss      auc
+    118  0.773333  0.514236 0.821403
+    117  0.740000  0.540595 0.787593
+    116  0.733333  0.538365 0.823761
+    103  0.720000  0.586511 0.768724
+     13  0.713333  0.565965 0.790184
+
+============================================================
+ Bottom 5 Worst Windows (by accuracy)
+============================================================
+ window  accuracy  log_loss      auc
+     25  0.520000  0.714683 0.589410
+     22  0.533333  0.774196 0.543981
+     57  0.533333  0.706536 0.556852
+     29  0.546667  0.677250 0.592893
+    109  0.553333  0.699537 0.597500
+
+2026-04-13 02:29:17,322 [INFO] ✅ تم التقييم
+2026-04-13 02:29:17,323 [INFO] 
+▶️ بدء: تنظيف الملفات
+2026-04-13 02:29:17,323 [INFO] 
+2026-04-13 02:29:17,323 [INFO] ==================================================
+2026-04-13 02:29:17,323 [INFO] 🧹 الخطوة 7: تنظيف الملفات
+2026-04-13 02:29:17,324 [INFO] ==================================================
+2026-04-13 02:29:17,327 [INFO]   🗑️ حذف: D:\SHARP\__pycache__
+2026-04-13 02:29:17,331 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\__pycache__
+2026-04-13 02:29:17,333 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\certifi\__pycache__
+2026-04-13 02:29:17,337 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\charset_normalizer\__pycache__
+2026-04-13 02:29:17,340 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\colorama\__pycache__
+2026-04-13 02:29:17,344 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\contourpy\__pycache__
+2026-04-13 02:29:17,347 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\cycler\__pycache__
+2026-04-13 02:29:17,350 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\dateutil\__pycache__
+2026-04-13 02:29:17,360 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\__pycache__
+2026-04-13 02:29:17,364 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\idna\__pycache__
+2026-04-13 02:29:17,370 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\joblib\__pycache__
+2026-04-13 02:29:17,371 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\kiwisolver\__pycache__
+2026-04-13 02:29:17,374 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\lightgbm\__pycache__
+2026-04-13 02:29:17,393 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\__pycache__
+2026-04-13 02:29:17,394 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\__pycache__
+2026-04-13 02:29:17,401 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\__pycache__
+2026-04-13 02:29:17,405 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\packaging\__pycache__
+2026-04-13 02:29:17,406 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\__pycache__
+2026-04-13 02:29:17,430 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\PIL\__pycache__
+2026-04-13 02:29:17,434 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\__pycache__
+2026-04-13 02:29:17,437 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pyparsing\__pycache__
+2026-04-13 02:29:17,442 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\requests\__pycache__
+2026-04-13 02:29:17,443 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\__pycache__
+2026-04-13 02:29:17,451 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\seaborn\__pycache__
+2026-04-13 02:29:17,457 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\__pycache__
+2026-04-13 02:29:17,459 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tenacity\__pycache__
+2026-04-13 02:29:17,470 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tqdm\__pycache__
+2026-04-13 02:29:17,471 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\__pycache__
+2026-04-13 02:29:17,475 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\urllib3\__pycache__
+2026-04-13 02:29:17,480 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\xgboost\__pycache__
+2026-04-13 02:29:17,485 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\xgboost\dask\__pycache__
+2026-04-13 02:29:17,488 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\xgboost\spark\__pycache__
+2026-04-13 02:29:17,501 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\xgboost\testing\__pycache__
+2026-04-13 02:29:17,504 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\urllib3\contrib\__pycache__
+2026-04-13 02:29:17,505 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\urllib3\http2\__pycache__
+2026-04-13 02:29:17,508 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\urllib3\util\__pycache__
+2026-04-13 02:29:17,516 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\urllib3\contrib\emscripten\__pycache__
+2026-04-13 02:29:17,519 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\__pycache__
+2026-04-13 02:29:17,521 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Africa\__pycache__
+2026-04-13 02:29:17,523 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\America\__pycache__
+2026-04-13 02:29:17,524 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Antarctica\__pycache__
+2026-04-13 02:29:17,525 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Arctic\__pycache__
+2026-04-13 02:29:17,526 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Asia\__pycache__
+2026-04-13 02:29:17,527 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Atlantic\__pycache__
+2026-04-13 02:29:17,531 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Australia\__pycache__
+2026-04-13 02:29:17,536 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Brazil\__pycache__
+2026-04-13 02:29:17,537 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Canada\__pycache__
+2026-04-13 02:29:17,539 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Chile\__pycache__
+2026-04-13 02:29:17,541 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Etc\__pycache__
+2026-04-13 02:29:17,543 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Europe\__pycache__
+2026-04-13 02:29:17,544 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Indian\__pycache__
+2026-04-13 02:29:17,551 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Mexico\__pycache__
+2026-04-13 02:29:17,554 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\Pacific\__pycache__
+2026-04-13 02:29:17,556 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\US\__pycache__
+2026-04-13 02:29:17,562 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\America\Argentina\__pycache__
+2026-04-13 02:29:17,570 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\America\Indiana\__pycache__
+2026-04-13 02:29:17,572 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\America\Kentucky\__pycache__
+2026-04-13 02:29:17,575 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tzdata\zoneinfo\America\North_Dakota\__pycache__
+2026-04-13 02:29:17,587 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tqdm\contrib\__pycache__
+2026-04-13 02:29:17,590 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\tenacity\asyncio\__pycache__
+2026-04-13 02:29:17,594 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\cluster\__pycache__
+2026-04-13 02:29:17,603 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\compose\__pycache__
+2026-04-13 02:29:17,605 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\covariance\__pycache__
+2026-04-13 02:29:17,606 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\cross_decomposition\__pycache__
+2026-04-13 02:29:17,614 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\__pycache__
+2026-04-13 02:29:17,624 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\decomposition\__pycache__
+2026-04-13 02:29:17,627 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\ensemble\__pycache__
+2026-04-13 02:29:17,633 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\experimental\__pycache__
+2026-04-13 02:29:17,639 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\__pycache__
+2026-04-13 02:29:17,643 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\feature_extraction\__pycache__
+2026-04-13 02:29:17,651 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\feature_selection\__pycache__
+2026-04-13 02:29:17,654 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\frozen\__pycache__
+2026-04-13 02:29:17,656 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\gaussian_process\__pycache__
+2026-04-13 02:29:17,658 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\impute\__pycache__
+2026-04-13 02:29:17,660 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\inspection\__pycache__
+2026-04-13 02:29:17,670 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\linear_model\__pycache__
+2026-04-13 02:29:17,673 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\manifold\__pycache__
+2026-04-13 02:29:17,685 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\metrics\__pycache__
+2026-04-13 02:29:17,749 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\mixture\__pycache__
+2026-04-13 02:29:17,754 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\model_selection\__pycache__
+2026-04-13 02:29:17,770 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\neighbors\__pycache__
+2026-04-13 02:29:17,785 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\neural_network\__pycache__
+2026-04-13 02:29:17,792 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\preprocessing\__pycache__
+2026-04-13 02:29:17,794 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\semi_supervised\__pycache__
+2026-04-13 02:29:17,796 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\svm\__pycache__
+2026-04-13 02:29:17,815 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\tests\__pycache__
+2026-04-13 02:29:17,826 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\tree\__pycache__
+2026-04-13 02:29:17,836 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\utils\__pycache__
+2026-04-13 02:29:17,837 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\_build_utils\__pycache__
+2026-04-13 02:29:17,838 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\_loss\__pycache__
+2026-04-13 02:29:17,839 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\__check_build\__pycache__
+2026-04-13 02:29:17,840 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\_loss\tests\__pycache__
+2026-04-13 02:29:17,856 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\utils\tests\__pycache__
+2026-04-13 02:29:17,857 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\utils\_repr_html\__pycache__
+2026-04-13 02:29:17,858 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\utils\_test_common\__pycache__
+2026-04-13 02:29:17,859 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\utils\_repr_html\tests\__pycache__
+2026-04-13 02:29:17,863 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\tree\tests\__pycache__
+2026-04-13 02:29:17,865 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\svm\tests\__pycache__
+2026-04-13 02:29:17,869 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\semi_supervised\tests\__pycache__
+2026-04-13 02:29:17,875 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\preprocessing\tests\__pycache__
+2026-04-13 02:29:17,878 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\neural_network\tests\__pycache__
+2026-04-13 02:29:17,883 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\neighbors\tests\__pycache__
+2026-04-13 02:29:17,888 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\model_selection\tests\__pycache__
+2026-04-13 02:29:17,891 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\mixture\tests\__pycache__
+2026-04-13 02:29:17,893 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\metrics\cluster\__pycache__
+2026-04-13 02:29:17,896 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\metrics\tests\__pycache__
+2026-04-13 02:29:17,898 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\metrics\_pairwise_distances_reduction\__pycache__
+2026-04-13 02:29:17,900 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\metrics\_plot\__pycache__
+2026-04-13 02:29:17,903 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\metrics\_plot\tests\__pycache__
+2026-04-13 02:29:17,910 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\metrics\cluster\tests\__pycache__
+2026-04-13 02:29:17,917 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\manifold\tests\__pycache__
+2026-04-13 02:29:17,930 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\linear_model\tests\__pycache__
+2026-04-13 02:29:17,935 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\linear_model\_glm\__pycache__
+2026-04-13 02:29:17,937 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\linear_model\_glm\tests\__pycache__
+2026-04-13 02:29:17,943 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\inspection\tests\__pycache__
+2026-04-13 02:29:17,949 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\inspection\_plot\__pycache__
+2026-04-13 02:29:17,951 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\inspection\_plot\tests\__pycache__
+2026-04-13 02:29:17,955 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\impute\tests\__pycache__
+2026-04-13 02:29:17,960 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\gaussian_process\tests\__pycache__
+2026-04-13 02:29:17,968 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\frozen\tests\__pycache__
+2026-04-13 02:29:17,977 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\feature_selection\tests\__pycache__
+2026-04-13 02:29:17,983 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\feature_extraction\tests\__pycache__
+2026-04-13 02:29:17,985 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\array_api_compat\__pycache__
+2026-04-13 02:29:17,989 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\array_api_extra\__pycache__
+2026-04-13 02:29:17,991 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\_numpydoc\__pycache__
+2026-04-13 02:29:17,992 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\_packaging\__pycache__
+2026-04-13 02:29:17,994 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\_scipy\__pycache__
+2026-04-13 02:29:17,998 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\_scipy\sparse\__pycache__
+2026-04-13 02:29:18,000 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\_scipy\sparse\csgraph\__pycache__
+2026-04-13 02:29:18,004 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\array_api_extra\_lib\__pycache__
+2026-04-13 02:29:18,016 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\array_api_extra\_lib\_utils\__pycache__
+2026-04-13 02:29:18,020 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\array_api_compat\common\__pycache__
+2026-04-13 02:29:18,022 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\array_api_compat\cupy\__pycache__
+2026-04-13 02:29:18,025 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\array_api_compat\dask\__pycache__
+2026-04-13 02:29:18,030 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\array_api_compat\numpy\__pycache__
+2026-04-13 02:29:18,035 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\array_api_compat\torch\__pycache__
+2026-04-13 02:29:18,041 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\externals\array_api_compat\dask\array\__pycache__
+2026-04-13 02:29:18,044 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\experimental\tests\__pycache__
+2026-04-13 02:29:18,049 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\ensemble\tests\__pycache__
+2026-04-13 02:29:18,053 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\ensemble\_hist_gradient_boosting\__pycache__
+2026-04-13 02:29:18,061 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\ensemble\_hist_gradient_boosting\tests\__pycache__
+2026-04-13 02:29:18,066 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\decomposition\tests\__pycache__
+2026-04-13 02:29:18,071 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\data\__pycache__
+2026-04-13 02:29:18,073 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\descr\__pycache__
+2026-04-13 02:29:18,074 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\images\__pycache__
+2026-04-13 02:29:18,081 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\__pycache__
+2026-04-13 02:29:18,083 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\__pycache__
+2026-04-13 02:29:18,085 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\__pycache__
+2026-04-13 02:29:18,087 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_1\__pycache__
+2026-04-13 02:29:18,092 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_1119\__pycache__
+2026-04-13 02:29:18,094 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_1590\__pycache__
+2026-04-13 02:29:18,097 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_2\__pycache__
+2026-04-13 02:29:18,098 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_292\__pycache__
+2026-04-13 02:29:18,100 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_3\__pycache__
+2026-04-13 02:29:18,102 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_40589\__pycache__
+2026-04-13 02:29:18,106 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_40675\__pycache__
+2026-04-13 02:29:18,107 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_40945\__pycache__
+2026-04-13 02:29:18,108 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_40966\__pycache__
+2026-04-13 02:29:18,110 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_42074\__pycache__
+2026-04-13 02:29:18,111 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_42585\__pycache__
+2026-04-13 02:29:18,113 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_561\__pycache__
+2026-04-13 02:29:18,115 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_61\__pycache__
+2026-04-13 02:29:18,116 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_62\__pycache__
+2026-04-13 02:29:18,119 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\cross_decomposition\tests\__pycache__
+2026-04-13 02:29:18,122 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\covariance\tests\__pycache__
+2026-04-13 02:29:18,127 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\compose\tests\__pycache__
+2026-04-13 02:29:18,132 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\cluster\tests\__pycache__
+2026-04-13 02:29:18,134 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\cluster\_hdbscan\__pycache__
+2026-04-13 02:29:18,135 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\sklearn\cluster\_hdbscan\tests\__pycache__
+2026-04-13 02:29:18,138 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\seaborn\colors\__pycache__
+2026-04-13 02:29:18,144 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\seaborn\external\__pycache__
+2026-04-13 02:29:18,149 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\seaborn\_core\__pycache__
+2026-04-13 02:29:18,151 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\seaborn\_marks\__pycache__
+2026-04-13 02:29:18,153 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\seaborn\_stats\__pycache__
+2026-04-13 02:29:18,156 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\cluster\__pycache__
+2026-04-13 02:29:18,162 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\constants\__pycache__
+2026-04-13 02:29:18,169 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\datasets\__pycache__
+2026-04-13 02:29:18,170 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\differentiate\__pycache__
+2026-04-13 02:29:18,176 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\fft\__pycache__
+2026-04-13 02:29:18,179 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\fftpack\__pycache__
+2026-04-13 02:29:18,182 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\integrate\__pycache__
+2026-04-13 02:29:18,191 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\interpolate\__pycache__
+2026-04-13 02:29:18,197 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\io\__pycache__
+2026-04-13 02:29:18,209 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\linalg\__pycache__
+2026-04-13 02:29:18,210 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\misc\__pycache__
+2026-04-13 02:29:18,214 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\ndimage\__pycache__
+2026-04-13 02:29:18,217 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\odr\__pycache__
+2026-04-13 02:29:18,232 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\optimize\__pycache__
+2026-04-13 02:29:18,244 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\signal\__pycache__
+2026-04-13 02:29:18,255 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\__pycache__
+2026-04-13 02:29:18,257 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\spatial\__pycache__
+2026-04-13 02:29:18,262 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\special\__pycache__
+2026-04-13 02:29:18,277 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\stats\__pycache__
+2026-04-13 02:29:18,288 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\__pycache__
+2026-04-13 02:29:18,291 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\array_api_compat\__pycache__
+2026-04-13 02:29:18,292 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\array_api_extra\__pycache__
+2026-04-13 02:29:18,294 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\cobyqa\__pycache__
+2026-04-13 02:29:18,301 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\pyprima\__pycache__
+2026-04-13 02:29:18,308 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\tests\__pycache__
+2026-04-13 02:29:18,309 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\_uarray\__pycache__
+2026-04-13 02:29:18,323 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\pyprima\cobyla\__pycache__
+2026-04-13 02:29:18,337 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\pyprima\common\__pycache__
+2026-04-13 02:29:18,340 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\cobyqa\subsolvers\__pycache__
+2026-04-13 02:29:18,342 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\cobyqa\utils\__pycache__
+2026-04-13 02:29:18,354 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\array_api_extra\_lib\__pycache__
+2026-04-13 02:29:18,358 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\array_api_extra\_lib\_utils\__pycache__
+2026-04-13 02:29:18,360 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\array_api_compat\common\__pycache__
+2026-04-13 02:29:18,367 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\array_api_compat\cupy\__pycache__
+2026-04-13 02:29:18,370 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\array_api_compat\dask\__pycache__
+2026-04-13 02:29:18,372 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\array_api_compat\numpy\__pycache__
+2026-04-13 02:29:18,374 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\array_api_compat\torch\__pycache__
+2026-04-13 02:29:18,377 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\_lib\array_api_compat\dask\array\__pycache__
+2026-04-13 02:29:18,392 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\stats\tests\__pycache__
+2026-04-13 02:29:18,392 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\stats\_levy_stable\__pycache__
+2026-04-13 02:29:18,393 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\stats\_rcont\__pycache__
+2026-04-13 02:29:18,394 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\stats\_unuran\__pycache__
+2026-04-13 02:29:18,399 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\stats\tests\data\__pycache__
+2026-04-13 02:29:18,425 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\special\tests\__pycache__
+2026-04-13 02:29:18,435 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\special\_precompute\__pycache__
+2026-04-13 02:29:18,437 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\special\tests\data\__pycache__
+2026-04-13 02:29:18,440 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\spatial\tests\__pycache__
+2026-04-13 02:29:18,442 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\spatial\transform\__pycache__
+2026-04-13 02:29:18,444 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\spatial\transform\tests\__pycache__
+2026-04-13 02:29:18,449 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\csgraph\__pycache__
+2026-04-13 02:29:18,452 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\__pycache__
+2026-04-13 02:29:18,457 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\tests\__pycache__
+2026-04-13 02:29:18,461 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\tests\__pycache__
+2026-04-13 02:29:18,464 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\_dsolve\__pycache__
+2026-04-13 02:29:18,467 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\_eigen\__pycache__
+2026-04-13 02:29:18,470 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\_isolve\__pycache__
+2026-04-13 02:29:18,473 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\_isolve\tests\__pycache__
+2026-04-13 02:29:18,475 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\_eigen\arpack\__pycache__
+2026-04-13 02:29:18,475 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\_eigen\lobpcg\__pycache__
+2026-04-13 02:29:18,477 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\_eigen\tests\__pycache__
+2026-04-13 02:29:18,479 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\_eigen\lobpcg\tests\__pycache__
+2026-04-13 02:29:18,484 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\_eigen\arpack\tests\__pycache__
+2026-04-13 02:29:18,485 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\linalg\_dsolve\tests\__pycache__
+2026-04-13 02:29:18,490 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\sparse\csgraph\tests\__pycache__
+2026-04-13 02:29:18,501 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\signal\tests\__pycache__
+2026-04-13 02:29:18,503 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\signal\windows\__pycache__
+2026-04-13 02:29:18,505 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\optimize\cython_optimize\__pycache__
+2026-04-13 02:29:18,521 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\optimize\tests\__pycache__
+2026-04-13 02:29:18,521 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\optimize\_highspy\__pycache__
+2026-04-13 02:29:18,523 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\optimize\_lsq\__pycache__
+2026-04-13 02:29:18,524 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\optimize\_shgo_lib\__pycache__
+2026-04-13 02:29:18,525 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\optimize\_trlib\__pycache__
+2026-04-13 02:29:18,527 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\optimize\_trustregion_constr\__pycache__
+2026-04-13 02:29:18,533 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\optimize\_trustregion_constr\tests\__pycache__
+2026-04-13 02:29:18,535 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\odr\tests\__pycache__
+2026-04-13 02:29:18,539 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\ndimage\tests\__pycache__
+2026-04-13 02:29:18,550 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\linalg\tests\__pycache__
+2026-04-13 02:29:18,553 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\io\arff\__pycache__
+2026-04-13 02:29:18,556 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\io\matlab\__pycache__
+2026-04-13 02:29:18,559 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\io\tests\__pycache__
+2026-04-13 02:29:18,560 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\io\_fast_matrix_market\__pycache__
+2026-04-13 02:29:18,561 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\io\_harwell_boeing\__pycache__
+2026-04-13 02:29:18,565 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\io\_harwell_boeing\tests\__pycache__
+2026-04-13 02:29:18,571 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\io\matlab\tests\__pycache__
+2026-04-13 02:29:18,574 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\io\arff\tests\__pycache__
+2026-04-13 02:29:18,578 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\interpolate\tests\__pycache__
+2026-04-13 02:29:18,586 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\integrate\tests\__pycache__
+2026-04-13 02:29:18,589 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\integrate\_ivp\__pycache__
+2026-04-13 02:29:18,591 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\integrate\_rules\__pycache__
+2026-04-13 02:29:18,592 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\integrate\_ivp\tests\__pycache__
+2026-04-13 02:29:18,594 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\fftpack\tests\__pycache__
+2026-04-13 02:29:18,602 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\fft\tests\__pycache__
+2026-04-13 02:29:18,605 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\fft\_pocketfft\__pycache__
+2026-04-13 02:29:18,606 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\fft\_pocketfft\tests\__pycache__
+2026-04-13 02:29:18,608 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\differentiate\tests\__pycache__
+2026-04-13 02:29:18,609 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\datasets\tests\__pycache__
+2026-04-13 02:29:18,616 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\constants\tests\__pycache__
+2026-04-13 02:29:18,622 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\scipy\cluster\tests\__pycache__
+2026-04-13 02:29:18,625 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pyparsing\ai\__pycache__
+2026-04-13 02:29:18,626 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pyparsing\diagram\__pycache__
+2026-04-13 02:29:18,627 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pyparsing\tools\__pycache__
+2026-04-13 02:29:18,630 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pyparsing\ai\show_best_practices\__pycache__
+2026-04-13 02:29:18,642 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\__pycache__
+2026-04-13 02:29:18,643 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\__pycache__
+2026-04-13 02:29:18,647 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__
+2026-04-13 02:29:18,651 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\certifi\__pycache__
+2026-04-13 02:29:18,654 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\dependency_groups\__pycache__
+2026-04-13 02:29:18,655 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\distlib\__pycache__
+2026-04-13 02:29:18,657 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\distro\__pycache__
+2026-04-13 02:29:18,659 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\idna\__pycache__
+2026-04-13 02:29:18,661 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\msgpack\__pycache__
+2026-04-13 02:29:18,669 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\packaging\__pycache__
+2026-04-13 02:29:18,670 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\pkg_resources\__pycache__
+2026-04-13 02:29:18,675 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__
+2026-04-13 02:29:18,681 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\pygments\__pycache__
+2026-04-13 02:29:18,684 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\__pycache__
+2026-04-13 02:29:18,689 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\requests\__pycache__
+2026-04-13 02:29:18,690 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\resolvelib\__pycache__
+2026-04-13 02:29:18,713 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\rich\__pycache__
+2026-04-13 02:29:18,718 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\tomli\__pycache__
+2026-04-13 02:29:18,720 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\tomli_w\__pycache__
+2026-04-13 02:29:18,722 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\truststore\__pycache__
+2026-04-13 02:29:18,725 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__
+2026-04-13 02:29:18,727 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\urllib3\contrib\__pycache__
+2026-04-13 02:29:18,731 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\urllib3\packages\__pycache__
+2026-04-13 02:29:18,740 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__
+2026-04-13 02:29:18,748 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\urllib3\packages\backports\__pycache__
+2026-04-13 02:29:18,755 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\urllib3\contrib\_securetransport\__pycache__
+2026-04-13 02:29:18,759 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\resolvelib\resolvers\__pycache__
+2026-04-13 02:29:18,761 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\__pycache__
+2026-04-13 02:29:18,768 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\pygments\filters\__pycache__
+2026-04-13 02:29:18,770 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\pygments\formatters\__pycache__
+2026-04-13 02:29:18,774 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\pygments\lexers\__pycache__
+2026-04-13 02:29:18,775 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\pygments\styles\__pycache__
+2026-04-13 02:29:18,777 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\packaging\licenses\__pycache__
+2026-04-13 02:29:18,789 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_vendor\cachecontrol\caches\__pycache__
+2026-04-13 02:29:18,792 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\cli\__pycache__
+2026-04-13 02:29:18,808 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\commands\__pycache__
+2026-04-13 02:29:18,811 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\distributions\__pycache__
+2026-04-13 02:29:18,820 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\index\__pycache__
+2026-04-13 02:29:18,824 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\locations\__pycache__
+2026-04-13 02:29:18,825 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\metadata\__pycache__
+2026-04-13 02:29:18,834 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\models\__pycache__
+2026-04-13 02:29:18,842 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\network\__pycache__
+2026-04-13 02:29:18,844 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\operations\__pycache__
+2026-04-13 02:29:18,856 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\req\__pycache__
+2026-04-13 02:29:18,857 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\resolution\__pycache__
+2026-04-13 02:29:18,867 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\utils\__pycache__
+2026-04-13 02:29:18,872 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\vcs\__pycache__
+2026-04-13 02:29:18,874 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\resolution\legacy\__pycache__
+2026-04-13 02:29:18,876 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__
+2026-04-13 02:29:18,877 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\operations\build\__pycache__
+2026-04-13 02:29:18,885 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\operations\install\__pycache__
+2026-04-13 02:29:18,888 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pip\_internal\metadata\importlib\__pycache__
+2026-04-13 02:29:18,890 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\api\__pycache__
+2026-04-13 02:29:18,891 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\arrays\__pycache__
+2026-04-13 02:29:18,893 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\compat\__pycache__
+2026-04-13 02:29:18,905 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\__pycache__
+2026-04-13 02:29:18,906 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\errors\__pycache__
+2026-04-13 02:29:18,910 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\io\__pycache__
+2026-04-13 02:29:18,913 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\plotting\__pycache__
+2026-04-13 02:29:18,923 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\__pycache__
+2026-04-13 02:29:18,925 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tseries\__pycache__
+2026-04-13 02:29:18,926 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\util\__pycache__
+2026-04-13 02:29:18,928 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\_config\__pycache__
+2026-04-13 02:29:18,933 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\_libs\__pycache__
+2026-04-13 02:29:18,940 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\_testing\__pycache__
+2026-04-13 02:29:18,942 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\_libs\tslibs\__pycache__
+2026-04-13 02:29:18,943 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\_libs\window\__pycache__
+2026-04-13 02:29:18,946 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\util\version\__pycache__
+2026-04-13 02:29:18,951 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\api\__pycache__
+2026-04-13 02:29:18,955 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\apply\__pycache__
+2026-04-13 02:29:18,958 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arithmetic\__pycache__
+2026-04-13 02:29:18,961 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\__pycache__
+2026-04-13 02:29:18,969 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\base\__pycache__
+2026-04-13 02:29:18,970 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\computation\__pycache__
+2026-04-13 02:29:18,973 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\config\__pycache__
+2026-04-13 02:29:18,974 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\construction\__pycache__
+2026-04-13 02:29:18,980 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\copy_view\__pycache__
+2026-04-13 02:29:18,985 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\dtypes\__pycache__
+2026-04-13 02:29:18,991 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\extension\__pycache__
+2026-04-13 02:29:19,003 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\frame\__pycache__
+2026-04-13 02:29:19,005 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\generic\__pycache__
+2026-04-13 02:29:19,010 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\groupby\__pycache__
+2026-04-13 02:29:19,020 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\__pycache__
+2026-04-13 02:29:19,023 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexing\__pycache__
+2026-04-13 02:29:19,024 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\interchange\__pycache__
+2026-04-13 02:29:19,025 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\internals\__pycache__
+2026-04-13 02:29:19,034 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\__pycache__
+2026-04-13 02:29:19,036 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\libs\__pycache__
+2026-04-13 02:29:19,040 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\plotting\__pycache__
+2026-04-13 02:29:19,042 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\reductions\__pycache__
+2026-04-13 02:29:19,044 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\resample\__pycache__
+2026-04-13 02:29:19,050 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\reshape\__pycache__
+2026-04-13 02:29:19,053 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\scalar\__pycache__
+2026-04-13 02:29:19,056 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\series\__pycache__
+2026-04-13 02:29:19,059 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\strings\__pycache__
+2026-04-13 02:29:19,063 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\tools\__pycache__
+2026-04-13 02:29:19,068 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\tseries\__pycache__
+2026-04-13 02:29:19,072 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\tslibs\__pycache__
+2026-04-13 02:29:19,080 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\util\__pycache__
+2026-04-13 02:29:19,087 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\window\__pycache__
+2026-04-13 02:29:19,089 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\window\moments\__pycache__
+2026-04-13 02:29:19,090 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\tseries\frequencies\__pycache__
+2026-04-13 02:29:19,092 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\tseries\holiday\__pycache__
+2026-04-13 02:29:19,103 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\tseries\offsets\__pycache__
+2026-04-13 02:29:19,105 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\series\accessors\__pycache__
+2026-04-13 02:29:19,108 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\series\indexing\__pycache__
+2026-04-13 02:29:19,127 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\series\methods\__pycache__
+2026-04-13 02:29:19,134 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\scalar\interval\__pycache__
+2026-04-13 02:29:19,136 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\scalar\period\__pycache__
+2026-04-13 02:29:19,138 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\scalar\timedelta\__pycache__
+2026-04-13 02:29:19,141 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\scalar\timestamp\__pycache__
+2026-04-13 02:29:19,148 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\scalar\timestamp\methods\__pycache__
+2026-04-13 02:29:19,150 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\scalar\timedelta\methods\__pycache__
+2026-04-13 02:29:19,154 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\reshape\concat\__pycache__
+2026-04-13 02:29:19,157 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\reshape\merge\__pycache__
+2026-04-13 02:29:19,159 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\plotting\frame\__pycache__
+2026-04-13 02:29:19,163 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\excel\__pycache__
+2026-04-13 02:29:19,171 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\formats\__pycache__
+2026-04-13 02:29:19,173 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\json\__pycache__
+2026-04-13 02:29:19,178 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\parser\__pycache__
+2026-04-13 02:29:19,188 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\pytables\__pycache__
+2026-04-13 02:29:19,189 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\sas\__pycache__
+2026-04-13 02:29:19,191 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\xml\__pycache__
+2026-04-13 02:29:19,194 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\parser\common\__pycache__
+2026-04-13 02:29:19,200 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\parser\dtypes\__pycache__
+2026-04-13 02:29:19,202 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\parser\usecols\__pycache__
+2026-04-13 02:29:19,206 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\io\formats\style\__pycache__
+2026-04-13 02:29:19,208 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexing\interval\__pycache__
+2026-04-13 02:29:19,211 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexing\multiindex\__pycache__
+2026-04-13 02:29:19,218 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\base_class\__pycache__
+2026-04-13 02:29:19,222 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\categorical\__pycache__
+2026-04-13 02:29:19,224 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\datetimelike_\__pycache__
+2026-04-13 02:29:19,231 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\datetimes\__pycache__
+2026-04-13 02:29:19,236 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\interval\__pycache__
+2026-04-13 02:29:19,241 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\multi\__pycache__
+2026-04-13 02:29:19,243 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\numeric\__pycache__
+2026-04-13 02:29:19,244 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\object\__pycache__
+2026-04-13 02:29:19,254 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\period\__pycache__
+2026-04-13 02:29:19,255 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\ranges\__pycache__
+2026-04-13 02:29:19,256 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\string\__pycache__
+2026-04-13 02:29:19,259 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\timedeltas\__pycache__
+2026-04-13 02:29:19,264 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\timedeltas\methods\__pycache__
+2026-04-13 02:29:19,271 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\period\methods\__pycache__
+2026-04-13 02:29:19,276 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\indexes\datetimes\methods\__pycache__
+2026-04-13 02:29:19,282 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\groupby\aggregate\__pycache__
+2026-04-13 02:29:19,288 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\groupby\methods\__pycache__
+2026-04-13 02:29:19,289 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\groupby\transform\__pycache__
+2026-04-13 02:29:19,291 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\frame\constructors\__pycache__
+2026-04-13 02:29:19,299 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\frame\indexing\__pycache__
+2026-04-13 02:29:19,327 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\frame\methods\__pycache__
+2026-04-13 02:29:19,333 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\extension\array_with_attr\__pycache__
+2026-04-13 02:29:19,339 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\extension\base\__pycache__
+2026-04-13 02:29:19,340 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\extension\date\__pycache__
+2026-04-13 02:29:19,341 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\extension\decimal\__pycache__
+2026-04-13 02:29:19,343 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\extension\json\__pycache__
+2026-04-13 02:29:19,344 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\extension\list\__pycache__
+2026-04-13 02:29:19,347 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\extension\uuid\__pycache__
+2026-04-13 02:29:19,353 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\dtypes\cast\__pycache__
+2026-04-13 02:29:19,357 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\copy_view\index\__pycache__
+2026-04-13 02:29:19,360 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\boolean\__pycache__
+2026-04-13 02:29:19,371 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\categorical\__pycache__
+2026-04-13 02:29:19,373 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\datetimes\__pycache__
+2026-04-13 02:29:19,376 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\floating\__pycache__
+2026-04-13 02:29:19,383 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\integer\__pycache__
+2026-04-13 02:29:19,386 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\interval\__pycache__
+2026-04-13 02:29:19,388 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\masked\__pycache__
+2026-04-13 02:29:19,390 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\numpy_\__pycache__
+2026-04-13 02:29:19,391 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\period\__pycache__
+2026-04-13 02:29:19,395 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\sparse\__pycache__
+2026-04-13 02:29:19,400 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\string_\__pycache__
+2026-04-13 02:29:19,403 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\tests\arrays\timedeltas\__pycache__
+2026-04-13 02:29:19,407 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\plotting\_matplotlib\__pycache__
+2026-04-13 02:29:19,408 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\io\clipboard\__pycache__
+2026-04-13 02:29:19,411 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\io\excel\__pycache__
+2026-04-13 02:29:19,418 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\io\formats\__pycache__
+2026-04-13 02:29:19,420 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\io\json\__pycache__
+2026-04-13 02:29:19,421 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\io\parsers\__pycache__
+2026-04-13 02:29:19,423 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\io\sas\__pycache__
+2026-04-13 02:29:19,427 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\arrays\__pycache__
+2026-04-13 02:29:19,434 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\array_algos\__pycache__
+2026-04-13 02:29:19,438 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\computation\__pycache__
+2026-04-13 02:29:19,441 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\dtypes\__pycache__
+2026-04-13 02:29:19,443 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\groupby\__pycache__
+2026-04-13 02:29:19,446 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\indexers\__pycache__
+2026-04-13 02:29:19,453 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\indexes\__pycache__
+2026-04-13 02:29:19,455 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\interchange\__pycache__
+2026-04-13 02:29:19,457 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\internals\__pycache__
+2026-04-13 02:29:19,458 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\methods\__pycache__
+2026-04-13 02:29:19,459 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\ops\__pycache__
+2026-04-13 02:29:19,467 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\reshape\__pycache__
+2026-04-13 02:29:19,468 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\sparse\__pycache__
+2026-04-13 02:29:19,470 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\strings\__pycache__
+2026-04-13 02:29:19,472 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\tools\__pycache__
+2026-04-13 02:29:19,473 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\util\__pycache__
+2026-04-13 02:29:19,475 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\window\__pycache__
+2026-04-13 02:29:19,476 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\_numba\__pycache__
+2026-04-13 02:29:19,478 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\_numba\kernels\__pycache__
+2026-04-13 02:29:19,486 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\arrays\arrow\__pycache__
+2026-04-13 02:29:19,488 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\core\arrays\sparse\__pycache__
+2026-04-13 02:29:19,489 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\compat\numpy\__pycache__
+2026-04-13 02:29:19,490 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\api\executors\__pycache__
+2026-04-13 02:29:19,491 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\api\extensions\__pycache__
+2026-04-13 02:29:19,491 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\api\indexers\__pycache__
+2026-04-13 02:29:19,492 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\api\interchange\__pycache__
+2026-04-13 02:29:19,494 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\api\types\__pycache__
+2026-04-13 02:29:19,497 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\pandas\api\typing\__pycache__
+2026-04-13 02:29:19,502 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\packaging\licenses\__pycache__
+2026-04-13 02:29:19,509 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\char\__pycache__
+2026-04-13 02:29:19,518 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\core\__pycache__
+2026-04-13 02:29:19,519 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\ctypeslib\__pycache__
+2026-04-13 02:29:19,520 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\doc\__pycache__
+2026-04-13 02:29:19,523 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\f2py\__pycache__
+2026-04-13 02:29:19,524 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\fft\__pycache__
+2026-04-13 02:29:19,537 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\lib\__pycache__
+2026-04-13 02:29:19,537 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\linalg\__pycache__
+2026-04-13 02:29:19,539 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\ma\__pycache__
+2026-04-13 02:29:19,540 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\matrixlib\__pycache__
+2026-04-13 02:29:19,542 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\polynomial\__pycache__
+2026-04-13 02:29:19,543 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\random\__pycache__
+2026-04-13 02:29:19,544 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\rec\__pycache__
+2026-04-13 02:29:19,546 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\strings\__pycache__
+2026-04-13 02:29:19,550 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\testing\__pycache__
+2026-04-13 02:29:19,555 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\tests\__pycache__
+2026-04-13 02:29:19,557 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\typing\__pycache__
+2026-04-13 02:29:19,569 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\_core\__pycache__
+2026-04-13 02:29:19,573 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\_pyinstaller\__pycache__
+2026-04-13 02:29:19,575 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\_typing\__pycache__
+2026-04-13 02:29:19,576 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\_utils\__pycache__
+2026-04-13 02:29:19,584 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\_pyinstaller\tests\__pycache__
+2026-04-13 02:29:19,607 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\_core\tests\__pycache__
+2026-04-13 02:29:19,609 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\_core\tests\examples\cython\__pycache__
+2026-04-13 02:29:19,610 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\_core\tests\examples\limited_api\__pycache__
+2026-04-13 02:29:19,615 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\typing\tests\__pycache__
+2026-04-13 02:29:19,625 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\typing\tests\data\pass\__pycache__
+2026-04-13 02:29:19,627 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\testing\tests\__pycache__
+2026-04-13 02:29:19,630 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\testing\_private\__pycache__
+2026-04-13 02:29:19,639 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\random\tests\__pycache__
+2026-04-13 02:29:19,715 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\random\_examples\cffi\__pycache__
+2026-04-13 02:29:19,728 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\random\_examples\numba\__pycache__
+2026-04-13 02:29:19,742 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\random\tests\data\__pycache__
+2026-04-13 02:29:19,749 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\polynomial\tests\__pycache__
+2026-04-13 02:29:19,776 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\matrixlib\tests\__pycache__
+2026-04-13 02:29:19,785 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\ma\tests\__pycache__
+2026-04-13 02:29:19,787 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\linalg\tests\__pycache__
+2026-04-13 02:29:19,793 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\lib\tests\__pycache__
+2026-04-13 02:29:19,797 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\fft\tests\__pycache__
+2026-04-13 02:29:19,806 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\f2py\tests\__pycache__
+2026-04-13 02:29:19,808 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\numpy\f2py\_backends\__pycache__
+2026-04-13 02:29:19,820 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\library\__pycache__
+2026-04-13 02:29:19,821 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\live\__pycache__
+2026-04-13 02:29:19,822 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\stats\__pycache__
+2026-04-13 02:29:19,859 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\stats\endpoints\__pycache__
+2026-04-13 02:29:19,863 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\stats\library\__pycache__
+2026-04-13 02:29:19,867 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\stats\static\__pycache__
+2026-04-13 02:29:19,869 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\stats\endpoints\_expected_data\__pycache__
+2026-04-13 02:29:19,873 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\stats\endpoints\_parsers\__pycache__
+2026-04-13 02:29:19,874 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\live\nba\__pycache__
+2026-04-13 02:29:19,876 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\live\nba\endpoints\__pycache__
+2026-04-13 02:29:19,877 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\live\nba\library\__pycache__
+2026-04-13 02:29:19,881 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\nba_api\library\debug\__pycache__
+2026-04-13 02:29:19,884 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\mpl_toolkits\axes_grid1\__pycache__
+2026-04-13 02:29:19,887 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\mpl_toolkits\axisartist\__pycache__
+2026-04-13 02:29:19,888 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\mpl_toolkits\mplot3d\__pycache__
+2026-04-13 02:29:19,890 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\mpl_toolkits\mplot3d\tests\__pycache__
+2026-04-13 02:29:19,892 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\mpl_toolkits\axisartist\tests\__pycache__
+2026-04-13 02:29:19,894 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\mpl_toolkits\axes_grid1\tests\__pycache__
+2026-04-13 02:29:19,898 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\axes\__pycache__
+2026-04-13 02:29:19,908 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\backends\__pycache__
+2026-04-13 02:29:19,909 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\projections\__pycache__
+2026-04-13 02:29:19,910 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\sphinxext\__pycache__
+2026-04-13 02:29:19,914 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\style\__pycache__
+2026-04-13 02:29:19,920 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\testing\__pycache__
+2026-04-13 02:29:19,942 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\tests\__pycache__
+2026-04-13 02:29:19,944 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\tri\__pycache__
+2026-04-13 02:29:19,947 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\_api\__pycache__
+2026-04-13 02:29:19,953 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\testing\jpl_units\__pycache__
+2026-04-13 02:29:19,955 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\matplotlib\backends\qt_editor\__pycache__
+2026-04-13 02:29:19,958 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\joblib\externals\__pycache__
+2026-04-13 02:29:19,969 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\joblib\test\__pycache__
+2026-04-13 02:29:19,971 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\joblib\test\data\__pycache__
+2026-04-13 02:29:19,972 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\joblib\externals\cloudpickle\__pycache__
+2026-04-13 02:29:19,973 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\joblib\externals\loky\__pycache__
+2026-04-13 02:29:19,976 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\joblib\externals\loky\backend\__pycache__
+2026-04-13 02:29:19,982 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\cffLib\__pycache__
+2026-04-13 02:29:19,986 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\colorLib\__pycache__
+2026-04-13 02:29:19,987 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\config\__pycache__
+2026-04-13 02:29:19,989 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\cu2qu\__pycache__
+2026-04-13 02:29:19,991 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\designspaceLib\__pycache__
+2026-04-13 02:29:19,993 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\diff\__pycache__
+2026-04-13 02:29:19,994 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\encodings\__pycache__
+2026-04-13 02:29:20,003 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\feaLib\__pycache__
+2026-04-13 02:29:20,005 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\merge\__pycache__
+2026-04-13 02:29:20,020 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\misc\__pycache__
+2026-04-13 02:29:20,021 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\mtiLib\__pycache__
+2026-04-13 02:29:20,022 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\otlLib\__pycache__
+2026-04-13 02:29:20,032 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\pens\__pycache__
+2026-04-13 02:29:20,036 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\qu2cu\__pycache__
+2026-04-13 02:29:20,037 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\subset\__pycache__
+2026-04-13 02:29:20,038 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\svgLib\__pycache__
+2026-04-13 02:29:20,039 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\t1Lib\__pycache__
+2026-04-13 02:29:20,043 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\ttLib\__pycache__
+2026-04-13 02:29:20,049 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\ufoLib\__pycache__
+2026-04-13 02:29:20,052 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\unicodedata\__pycache__
+2026-04-13 02:29:20,058 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\varLib\__pycache__
+2026-04-13 02:29:20,063 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\voltLib\__pycache__
+2026-04-13 02:29:20,068 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\varLib\avar\__pycache__
+2026-04-13 02:29:20,071 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\varLib\instancer\__pycache__
+2026-04-13 02:29:20,102 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\ttLib\tables\__pycache__
+2026-04-13 02:29:20,104 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\svgLib\path\__pycache__
+2026-04-13 02:29:20,106 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\otlLib\optimize\__pycache__
+2026-04-13 02:29:20,109 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\misc\filesystem\__pycache__
+2026-04-13 02:29:20,110 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\fontTools\misc\plistlib\__pycache__
+2026-04-13 02:29:20,117 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\dateutil\parser\__pycache__
+2026-04-13 02:29:20,226 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\dateutil\tz\__pycache__
+2026-04-13 02:29:20,230 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\dateutil\zoneinfo\__pycache__
+2026-04-13 02:29:20,233 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\contourpy\util\__pycache__
+2026-04-13 02:29:20,236 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\colorama\tests\__pycache__
+2026-04-13 02:29:20,238 [INFO]   🗑️ حذف: D:\SHARP\venv\Lib\site-packages\charset_normalizer\cli\__pycache__
+2026-04-13 02:29:20,243 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\__pycache__
+2026-04-13 02:29:20,247 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\certifi\__pycache__
+2026-04-13 02:29:20,250 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\charset_normalizer\__pycache__
+2026-04-13 02:29:20,253 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\colorama\__pycache__
+2026-04-13 02:29:20,257 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\contourpy\__pycache__
+2026-04-13 02:29:20,257 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\cycler\__pycache__
+2026-04-13 02:29:20,260 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\dateutil\__pycache__
+2026-04-13 02:29:20,265 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\__pycache__
+2026-04-13 02:29:20,270 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\idna\__pycache__
+2026-04-13 02:29:20,275 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\joblib\__pycache__
+2026-04-13 02:29:20,277 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\kiwisolver\__pycache__
+2026-04-13 02:29:20,281 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\lightgbm\__pycache__
+2026-04-13 02:29:20,303 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\__pycache__
+2026-04-13 02:29:20,304 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\__pycache__
+2026-04-13 02:29:20,308 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\__pycache__
+2026-04-13 02:29:20,313 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\packaging\__pycache__
+2026-04-13 02:29:20,316 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\__pycache__
+2026-04-13 02:29:20,348 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\PIL\__pycache__
+2026-04-13 02:29:20,349 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\__pycache__
+2026-04-13 02:29:20,351 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pyparsing\__pycache__
+2026-04-13 02:29:20,355 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\requests\__pycache__
+2026-04-13 02:29:20,357 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\__pycache__
+2026-04-13 02:29:20,365 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\seaborn\__pycache__
+2026-04-13 02:29:20,374 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\__pycache__
+2026-04-13 02:29:20,376 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tenacity\__pycache__
+2026-04-13 02:29:20,388 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tqdm\__pycache__
+2026-04-13 02:29:20,390 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\__pycache__
+2026-04-13 02:29:20,392 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\urllib3\__pycache__
+2026-04-13 02:29:20,398 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\xgboost\__pycache__
+2026-04-13 02:29:20,399 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\xgboost\dask\__pycache__
+2026-04-13 02:29:20,406 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\xgboost\spark\__pycache__
+2026-04-13 02:29:20,413 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\xgboost\testing\__pycache__
+2026-04-13 02:29:20,416 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\urllib3\contrib\__pycache__
+2026-04-13 02:29:20,418 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\urllib3\http2\__pycache__
+2026-04-13 02:29:20,424 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\urllib3\util\__pycache__
+2026-04-13 02:29:20,426 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\urllib3\contrib\emscripten\__pycache__
+2026-04-13 02:29:20,429 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\__pycache__
+2026-04-13 02:29:20,430 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Africa\__pycache__
+2026-04-13 02:29:20,431 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\America\__pycache__
+2026-04-13 02:29:20,432 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Antarctica\__pycache__
+2026-04-13 02:29:20,437 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Arctic\__pycache__
+2026-04-13 02:29:20,440 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Asia\__pycache__
+2026-04-13 02:29:20,441 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Atlantic\__pycache__
+2026-04-13 02:29:20,442 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Australia\__pycache__
+2026-04-13 02:29:20,442 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Brazil\__pycache__
+2026-04-13 02:29:20,443 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Canada\__pycache__
+2026-04-13 02:29:20,444 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Chile\__pycache__
+2026-04-13 02:29:20,445 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Etc\__pycache__
+2026-04-13 02:29:20,447 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Europe\__pycache__
+2026-04-13 02:29:20,448 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Indian\__pycache__
+2026-04-13 02:29:20,449 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Mexico\__pycache__
+2026-04-13 02:29:20,450 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\Pacific\__pycache__
+2026-04-13 02:29:20,455 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\US\__pycache__
+2026-04-13 02:29:20,461 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\America\Argentina\__pycache__
+2026-04-13 02:29:20,463 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\America\Indiana\__pycache__
+2026-04-13 02:29:20,464 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\America\Kentucky\__pycache__
+2026-04-13 02:29:20,465 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tzdata\zoneinfo\America\North_Dakota\__pycache__
+2026-04-13 02:29:20,471 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tqdm\contrib\__pycache__
+2026-04-13 02:29:20,475 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\tenacity\asyncio\__pycache__
+2026-04-13 02:29:20,479 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\cluster\__pycache__
+2026-04-13 02:29:20,480 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\compose\__pycache__
+2026-04-13 02:29:20,482 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\covariance\__pycache__
+2026-04-13 02:29:20,484 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\cross_decomposition\__pycache__
+2026-04-13 02:29:20,491 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\__pycache__
+2026-04-13 02:29:20,494 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\decomposition\__pycache__
+2026-04-13 02:29:20,497 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\ensemble\__pycache__
+2026-04-13 02:29:20,499 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\experimental\__pycache__
+2026-04-13 02:29:20,501 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\__pycache__
+2026-04-13 02:29:20,506 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\feature_extraction\__pycache__
+2026-04-13 02:29:20,509 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\feature_selection\__pycache__
+2026-04-13 02:29:20,510 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\frozen\__pycache__
+2026-04-13 02:29:20,511 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\gaussian_process\__pycache__
+2026-04-13 02:29:20,513 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\impute\__pycache__
+2026-04-13 02:29:20,515 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\inspection\__pycache__
+2026-04-13 02:29:20,521 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\linear_model\__pycache__
+2026-04-13 02:29:20,524 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\manifold\__pycache__
+2026-04-13 02:29:20,526 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\metrics\__pycache__
+2026-04-13 02:29:20,527 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\mixture\__pycache__
+2026-04-13 02:29:20,529 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\model_selection\__pycache__
+2026-04-13 02:29:20,532 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\neighbors\__pycache__
+2026-04-13 02:29:20,535 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\neural_network\__pycache__
+2026-04-13 02:29:20,540 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\preprocessing\__pycache__
+2026-04-13 02:29:20,541 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\semi_supervised\__pycache__
+2026-04-13 02:29:20,543 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\svm\__pycache__
+2026-04-13 02:29:20,553 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\tests\__pycache__
+2026-04-13 02:29:20,555 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\tree\__pycache__
+2026-04-13 02:29:20,562 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\utils\__pycache__
+2026-04-13 02:29:20,565 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\_build_utils\__pycache__
+2026-04-13 02:29:20,566 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\_loss\__pycache__
+2026-04-13 02:29:20,569 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\__check_build\__pycache__
+2026-04-13 02:29:20,575 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\_loss\tests\__pycache__
+2026-04-13 02:29:20,610 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\utils\tests\__pycache__
+2026-04-13 02:29:20,615 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\utils\_repr_html\__pycache__
+2026-04-13 02:29:20,617 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\utils\_test_common\__pycache__
+2026-04-13 02:29:20,619 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\utils\_repr_html\tests\__pycache__
+2026-04-13 02:29:20,624 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\tree\tests\__pycache__
+2026-04-13 02:29:20,626 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\svm\tests\__pycache__
+2026-04-13 02:29:20,631 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\semi_supervised\tests\__pycache__
+2026-04-13 02:29:20,640 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\preprocessing\tests\__pycache__
+2026-04-13 02:29:20,644 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\neural_network\tests\__pycache__
+2026-04-13 02:29:20,652 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\neighbors\tests\__pycache__
+2026-04-13 02:29:20,658 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\model_selection\tests\__pycache__
+2026-04-13 02:29:20,661 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\mixture\tests\__pycache__
+2026-04-13 02:29:20,664 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\metrics\cluster\__pycache__
+2026-04-13 02:29:20,673 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\metrics\tests\__pycache__
+2026-04-13 02:29:20,674 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\metrics\_pairwise_distances_reduction\__pycache__
+2026-04-13 02:29:20,677 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\metrics\_plot\__pycache__
+2026-04-13 02:29:20,681 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\metrics\_plot\tests\__pycache__
+2026-04-13 02:29:20,689 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\metrics\cluster\tests\__pycache__
+2026-04-13 02:29:20,693 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\manifold\tests\__pycache__
+2026-04-13 02:29:20,705 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\linear_model\tests\__pycache__
+2026-04-13 02:29:20,707 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\linear_model\_glm\__pycache__
+2026-04-13 02:29:20,709 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\linear_model\_glm\tests\__pycache__
+2026-04-13 02:29:20,711 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\inspection\tests\__pycache__
+2026-04-13 02:29:20,714 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\inspection\_plot\__pycache__
+2026-04-13 02:29:20,717 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\inspection\_plot\tests\__pycache__
+2026-04-13 02:29:20,723 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\impute\tests\__pycache__
+2026-04-13 02:29:20,727 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\gaussian_process\tests\__pycache__
+2026-04-13 02:29:20,730 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\frozen\tests\__pycache__
+2026-04-13 02:29:20,736 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\feature_selection\tests\__pycache__
+2026-04-13 02:29:20,741 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\feature_extraction\tests\__pycache__
+2026-04-13 02:29:20,743 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\array_api_compat\__pycache__
+2026-04-13 02:29:20,745 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\array_api_extra\__pycache__
+2026-04-13 02:29:20,747 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\_numpydoc\__pycache__
+2026-04-13 02:29:20,749 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\_packaging\__pycache__
+2026-04-13 02:29:20,751 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\_scipy\__pycache__
+2026-04-13 02:29:20,754 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\_scipy\sparse\__pycache__
+2026-04-13 02:29:20,758 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\_scipy\sparse\csgraph\__pycache__
+2026-04-13 02:29:20,760 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\array_api_extra\_lib\__pycache__
+2026-04-13 02:29:20,764 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\array_api_extra\_lib\_utils\__pycache__
+2026-04-13 02:29:20,766 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\array_api_compat\common\__pycache__
+2026-04-13 02:29:20,771 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\array_api_compat\cupy\__pycache__
+2026-04-13 02:29:20,774 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\array_api_compat\dask\__pycache__
+2026-04-13 02:29:20,776 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\array_api_compat\numpy\__pycache__
+2026-04-13 02:29:20,781 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\array_api_compat\torch\__pycache__
+2026-04-13 02:29:20,785 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\externals\array_api_compat\dask\array\__pycache__
+2026-04-13 02:29:20,791 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\experimental\tests\__pycache__
+2026-04-13 02:29:20,797 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\ensemble\tests\__pycache__
+2026-04-13 02:29:20,799 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\ensemble\_hist_gradient_boosting\__pycache__
+2026-04-13 02:29:20,808 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\ensemble\_hist_gradient_boosting\tests\__pycache__
+2026-04-13 02:29:20,815 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\decomposition\tests\__pycache__
+2026-04-13 02:29:20,817 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\data\__pycache__
+2026-04-13 02:29:20,819 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\descr\__pycache__
+2026-04-13 02:29:20,823 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\images\__pycache__
+2026-04-13 02:29:20,830 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\__pycache__
+2026-04-13 02:29:20,831 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\__pycache__
+2026-04-13 02:29:20,832 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\__pycache__
+2026-04-13 02:29:20,834 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_1\__pycache__
+2026-04-13 02:29:20,839 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_1119\__pycache__
+2026-04-13 02:29:20,840 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_1590\__pycache__
+2026-04-13 02:29:20,841 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_2\__pycache__
+2026-04-13 02:29:20,842 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_292\__pycache__
+2026-04-13 02:29:20,843 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_3\__pycache__
+2026-04-13 02:29:20,845 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_40589\__pycache__
+2026-04-13 02:29:20,847 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_40675\__pycache__
+2026-04-13 02:29:20,848 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_40945\__pycache__
+2026-04-13 02:29:20,849 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_40966\__pycache__
+2026-04-13 02:29:20,851 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_42074\__pycache__
+2026-04-13 02:29:20,854 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_42585\__pycache__
+2026-04-13 02:29:20,856 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_561\__pycache__
+2026-04-13 02:29:20,857 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_61\__pycache__
+2026-04-13 02:29:20,858 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\datasets\tests\data\openml\id_62\__pycache__
+2026-04-13 02:29:20,863 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\cross_decomposition\tests\__pycache__
+2026-04-13 02:29:20,869 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\covariance\tests\__pycache__
+2026-04-13 02:29:20,873 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\compose\tests\__pycache__
+2026-04-13 02:29:20,878 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\cluster\tests\__pycache__
+2026-04-13 02:29:20,880 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\cluster\_hdbscan\__pycache__
+2026-04-13 02:29:20,882 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\sklearn\cluster\_hdbscan\tests\__pycache__
+2026-04-13 02:29:20,886 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\seaborn\colors\__pycache__
+2026-04-13 02:29:20,892 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\seaborn\external\__pycache__
+2026-04-13 02:29:20,897 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\seaborn\_core\__pycache__
+2026-04-13 02:29:20,902 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\seaborn\_marks\__pycache__
+2026-04-13 02:29:20,907 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\seaborn\_stats\__pycache__
+2026-04-13 02:29:20,910 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\cluster\__pycache__
+2026-04-13 02:29:20,912 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\constants\__pycache__
+2026-04-13 02:29:20,915 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\datasets\__pycache__
+2026-04-13 02:29:20,919 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\differentiate\__pycache__
+2026-04-13 02:29:20,924 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\fft\__pycache__
+2026-04-13 02:29:20,927 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\fftpack\__pycache__
+2026-04-13 02:29:20,932 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\integrate\__pycache__
+2026-04-13 02:29:20,941 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\interpolate\__pycache__
+2026-04-13 02:29:20,946 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\io\__pycache__
+2026-04-13 02:29:20,955 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\linalg\__pycache__
+2026-04-13 02:29:20,957 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\misc\__pycache__
+2026-04-13 02:29:20,959 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\ndimage\__pycache__
+2026-04-13 02:29:20,963 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\odr\__pycache__
+2026-04-13 02:29:20,975 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\optimize\__pycache__
+2026-04-13 02:29:20,988 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\signal\__pycache__
+2026-04-13 02:29:20,993 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\__pycache__
+2026-04-13 02:29:20,997 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\spatial\__pycache__
+2026-04-13 02:29:21,003 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\special\__pycache__
+2026-04-13 02:29:21,015 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\stats\__pycache__
+2026-04-13 02:29:21,021 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\__pycache__
+2026-04-13 02:29:21,023 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\array_api_compat\__pycache__
+2026-04-13 02:29:21,024 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\array_api_extra\__pycache__
+2026-04-13 02:29:21,026 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\cobyqa\__pycache__
+2026-04-13 02:29:21,027 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\pyprima\__pycache__
+2026-04-13 02:29:21,038 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\tests\__pycache__
+2026-04-13 02:29:21,039 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\_uarray\__pycache__
+2026-04-13 02:29:21,044 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\pyprima\cobyla\__pycache__
+2026-04-13 02:29:21,064 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\pyprima\common\__pycache__
+2026-04-13 02:29:21,067 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\cobyqa\subsolvers\__pycache__
+2026-04-13 02:29:21,070 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\cobyqa\utils\__pycache__
+2026-04-13 02:29:21,072 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\array_api_extra\_lib\__pycache__
+2026-04-13 02:29:21,074 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\array_api_extra\_lib\_utils\__pycache__
+2026-04-13 02:29:21,077 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\array_api_compat\common\__pycache__
+2026-04-13 02:29:21,080 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\array_api_compat\cupy\__pycache__
+2026-04-13 02:29:21,081 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\array_api_compat\dask\__pycache__
+2026-04-13 02:29:21,084 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\array_api_compat\numpy\__pycache__
+2026-04-13 02:29:21,088 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\array_api_compat\torch\__pycache__
+2026-04-13 02:29:21,096 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\_lib\array_api_compat\dask\array\__pycache__
+2026-04-13 02:29:21,116 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\stats\tests\__pycache__
+2026-04-13 02:29:21,120 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\stats\_levy_stable\__pycache__
+2026-04-13 02:29:21,122 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\stats\_rcont\__pycache__
+2026-04-13 02:29:21,123 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\stats\_unuran\__pycache__
+2026-04-13 02:29:21,125 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\stats\tests\data\__pycache__
+2026-04-13 02:29:21,150 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\special\tests\__pycache__
+2026-04-13 02:29:21,158 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\special\_precompute\__pycache__
+2026-04-13 02:29:21,160 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\special\tests\data\__pycache__
+2026-04-13 02:29:21,164 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\spatial\tests\__pycache__
+2026-04-13 02:29:21,170 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\spatial\transform\__pycache__
+2026-04-13 02:29:21,174 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\spatial\transform\tests\__pycache__
+2026-04-13 02:29:21,177 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\csgraph\__pycache__
+2026-04-13 02:29:21,181 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\__pycache__
+2026-04-13 02:29:21,190 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\tests\__pycache__
+2026-04-13 02:29:21,195 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\tests\__pycache__
+2026-04-13 02:29:21,197 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\_dsolve\__pycache__
+2026-04-13 02:29:21,199 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\_eigen\__pycache__
+2026-04-13 02:29:21,203 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\_isolve\__pycache__
+2026-04-13 02:29:21,210 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\_isolve\tests\__pycache__
+2026-04-13 02:29:21,212 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\_eigen\arpack\__pycache__
+2026-04-13 02:29:21,214 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\_eigen\lobpcg\__pycache__
+2026-04-13 02:29:21,215 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\_eigen\tests\__pycache__
+2026-04-13 02:29:21,219 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\_eigen\lobpcg\tests\__pycache__
+2026-04-13 02:29:21,224 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\_eigen\arpack\tests\__pycache__
+2026-04-13 02:29:21,225 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\linalg\_dsolve\tests\__pycache__
+2026-04-13 02:29:21,231 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\sparse\csgraph\tests\__pycache__
+2026-04-13 02:29:21,242 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\signal\tests\__pycache__
+2026-04-13 02:29:21,243 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\signal\windows\__pycache__
+2026-04-13 02:29:21,245 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\optimize\cython_optimize\__pycache__
+2026-04-13 02:29:21,260 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\optimize\tests\__pycache__
+2026-04-13 02:29:21,261 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\optimize\_highspy\__pycache__
+2026-04-13 02:29:21,264 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\optimize\_lsq\__pycache__
+2026-04-13 02:29:21,265 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\optimize\_shgo_lib\__pycache__
+2026-04-13 02:29:21,266 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\optimize\_trlib\__pycache__
+2026-04-13 02:29:21,270 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\optimize\_trustregion_constr\__pycache__
+2026-04-13 02:29:21,274 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\optimize\_trustregion_constr\tests\__pycache__
+2026-04-13 02:29:21,277 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\odr\tests\__pycache__
+2026-04-13 02:29:21,281 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\ndimage\tests\__pycache__
+2026-04-13 02:29:21,291 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\linalg\tests\__pycache__
+2026-04-13 02:29:21,293 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\io\arff\__pycache__
+2026-04-13 02:29:21,299 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\io\matlab\__pycache__
+2026-04-13 02:29:21,305 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\io\tests\__pycache__
+2026-04-13 02:29:21,306 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\io\_fast_matrix_market\__pycache__
+2026-04-13 02:29:21,308 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\io\_harwell_boeing\__pycache__
+2026-04-13 02:29:21,309 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\io\_harwell_boeing\tests\__pycache__
+2026-04-13 02:29:21,315 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\io\matlab\tests\__pycache__
+2026-04-13 02:29:21,357 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\io\arff\tests\__pycache__
+2026-04-13 02:29:21,370 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\interpolate\tests\__pycache__
+2026-04-13 02:29:21,419 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\integrate\tests\__pycache__
+2026-04-13 02:29:21,430 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\integrate\_ivp\__pycache__
+2026-04-13 02:29:21,433 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\integrate\_rules\__pycache__
+2026-04-13 02:29:21,434 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\integrate\_ivp\tests\__pycache__
+2026-04-13 02:29:21,438 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\fftpack\tests\__pycache__
+2026-04-13 02:29:21,452 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\fft\tests\__pycache__
+2026-04-13 02:29:21,455 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\fft\_pocketfft\__pycache__
+2026-04-13 02:29:21,457 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\fft\_pocketfft\tests\__pycache__
+2026-04-13 02:29:21,462 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\differentiate\tests\__pycache__
+2026-04-13 02:29:21,465 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\datasets\tests\__pycache__
+2026-04-13 02:29:21,467 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\constants\tests\__pycache__
+2026-04-13 02:29:21,469 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\scipy\cluster\tests\__pycache__
+2026-04-13 02:29:21,471 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pyparsing\ai\__pycache__
+2026-04-13 02:29:21,472 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pyparsing\diagram\__pycache__
+2026-04-13 02:29:21,474 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pyparsing\tools\__pycache__
+2026-04-13 02:29:21,475 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pyparsing\ai\show_best_practices\__pycache__
+2026-04-13 02:29:21,485 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\__pycache__
+2026-04-13 02:29:21,486 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\__pycache__
+2026-04-13 02:29:21,489 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\cachecontrol\__pycache__
+2026-04-13 02:29:21,490 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\certifi\__pycache__
+2026-04-13 02:29:21,493 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\dependency_groups\__pycache__
+2026-04-13 02:29:21,497 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\distlib\__pycache__
+2026-04-13 02:29:21,502 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\distro\__pycache__
+2026-04-13 02:29:21,505 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\idna\__pycache__
+2026-04-13 02:29:21,506 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\msgpack\__pycache__
+2026-04-13 02:29:21,510 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\packaging\__pycache__
+2026-04-13 02:29:21,515 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\pkg_resources\__pycache__
+2026-04-13 02:29:21,520 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\platformdirs\__pycache__
+2026-04-13 02:29:21,524 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\pygments\__pycache__
+2026-04-13 02:29:21,525 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\__pycache__
+2026-04-13 02:29:21,535 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\requests\__pycache__
+2026-04-13 02:29:21,537 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\resolvelib\__pycache__
+2026-04-13 02:29:21,567 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\rich\__pycache__
+2026-04-13 02:29:21,568 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\tomli\__pycache__
+2026-04-13 02:29:21,569 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\tomli_w\__pycache__
+2026-04-13 02:29:21,571 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\truststore\__pycache__
+2026-04-13 02:29:21,574 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\urllib3\__pycache__
+2026-04-13 02:29:21,576 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\urllib3\contrib\__pycache__
+2026-04-13 02:29:21,578 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\urllib3\packages\__pycache__
+2026-04-13 02:29:21,586 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\urllib3\util\__pycache__
+2026-04-13 02:29:21,589 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\urllib3\packages\backports\__pycache__
+2026-04-13 02:29:21,590 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\urllib3\contrib\_securetransport\__pycache__
+2026-04-13 02:29:21,596 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\resolvelib\resolvers\__pycache__
+2026-04-13 02:29:21,602 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\__pycache__
+2026-04-13 02:29:21,603 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\pygments\filters\__pycache__
+2026-04-13 02:29:21,604 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\pygments\formatters\__pycache__
+2026-04-13 02:29:21,606 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\pygments\lexers\__pycache__
+2026-04-13 02:29:21,607 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\pygments\styles\__pycache__
+2026-04-13 02:29:21,609 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\packaging\licenses\__pycache__
+2026-04-13 02:29:21,612 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_vendor\cachecontrol\caches\__pycache__
+2026-04-13 02:29:21,620 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\cli\__pycache__
+2026-04-13 02:29:21,624 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\commands\__pycache__
+2026-04-13 02:29:21,626 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\distributions\__pycache__
+2026-04-13 02:29:21,630 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\index\__pycache__
+2026-04-13 02:29:21,635 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\locations\__pycache__
+2026-04-13 02:29:21,637 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\metadata\__pycache__
+2026-04-13 02:29:21,640 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\models\__pycache__
+2026-04-13 02:29:21,643 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\network\__pycache__
+2026-04-13 02:29:21,649 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\operations\__pycache__
+2026-04-13 02:29:21,655 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\req\__pycache__
+2026-04-13 02:29:21,656 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\resolution\__pycache__
+2026-04-13 02:29:21,665 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\utils\__pycache__
+2026-04-13 02:29:21,669 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\vcs\__pycache__
+2026-04-13 02:29:21,670 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\resolution\legacy\__pycache__
+2026-04-13 02:29:21,673 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\resolution\resolvelib\__pycache__
+2026-04-13 02:29:21,676 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\operations\build\__pycache__
+2026-04-13 02:29:21,677 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\operations\install\__pycache__
+2026-04-13 02:29:21,681 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pip\_internal\metadata\importlib\__pycache__
+2026-04-13 02:29:21,686 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\api\__pycache__
+2026-04-13 02:29:21,687 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\arrays\__pycache__
+2026-04-13 02:29:21,688 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\compat\__pycache__
+2026-04-13 02:29:21,692 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\__pycache__
+2026-04-13 02:29:21,693 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\errors\__pycache__
+2026-04-13 02:29:21,702 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\io\__pycache__
+2026-04-13 02:29:21,704 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\plotting\__pycache__
+2026-04-13 02:29:21,708 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\__pycache__
+2026-04-13 02:29:21,710 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tseries\__pycache__
+2026-04-13 02:29:21,715 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\util\__pycache__
+2026-04-13 02:29:21,718 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\_config\__pycache__
+2026-04-13 02:29:21,719 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\_libs\__pycache__
+2026-04-13 02:29:21,720 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\_testing\__pycache__
+2026-04-13 02:29:21,721 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\_libs\tslibs\__pycache__
+2026-04-13 02:29:21,722 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\_libs\window\__pycache__
+2026-04-13 02:29:21,724 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\util\version\__pycache__
+2026-04-13 02:29:21,726 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\api\__pycache__
+2026-04-13 02:29:21,735 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\apply\__pycache__
+2026-04-13 02:29:21,739 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arithmetic\__pycache__
+2026-04-13 02:29:21,743 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\__pycache__
+2026-04-13 02:29:21,752 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\base\__pycache__
+2026-04-13 02:29:21,754 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\computation\__pycache__
+2026-04-13 02:29:21,756 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\config\__pycache__
+2026-04-13 02:29:21,757 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\construction\__pycache__
+2026-04-13 02:29:21,768 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\copy_view\__pycache__
+2026-04-13 02:29:21,771 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\dtypes\__pycache__
+2026-04-13 02:29:21,776 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\extension\__pycache__
+2026-04-13 02:29:21,787 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\frame\__pycache__
+2026-04-13 02:29:21,790 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\generic\__pycache__
+2026-04-13 02:29:21,798 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\groupby\__pycache__
+2026-04-13 02:29:21,803 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\__pycache__
+2026-04-13 02:29:21,808 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexing\__pycache__
+2026-04-13 02:29:21,810 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\interchange\__pycache__
+2026-04-13 02:29:21,813 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\internals\__pycache__
+2026-04-13 02:29:21,822 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\__pycache__
+2026-04-13 02:29:21,824 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\libs\__pycache__
+2026-04-13 02:29:21,830 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\plotting\__pycache__
+2026-04-13 02:29:21,834 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\reductions\__pycache__
+2026-04-13 02:29:21,838 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\resample\__pycache__
+2026-04-13 02:29:21,841 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\reshape\__pycache__
+2026-04-13 02:29:21,843 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\scalar\__pycache__
+2026-04-13 02:29:21,852 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\series\__pycache__
+2026-04-13 02:29:21,855 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\strings\__pycache__
+2026-04-13 02:29:21,857 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\tools\__pycache__
+2026-04-13 02:29:21,857 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\tseries\__pycache__
+2026-04-13 02:29:21,868 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\tslibs\__pycache__
+2026-04-13 02:29:21,875 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\util\__pycache__
+2026-04-13 02:29:21,886 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\window\__pycache__
+2026-04-13 02:29:21,888 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\window\moments\__pycache__
+2026-04-13 02:29:21,890 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\tseries\frequencies\__pycache__
+2026-04-13 02:29:21,891 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\tseries\holiday\__pycache__
+2026-04-13 02:29:21,902 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\tseries\offsets\__pycache__
+2026-04-13 02:29:21,905 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\series\accessors\__pycache__
+2026-04-13 02:29:21,908 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\series\indexing\__pycache__
+2026-04-13 02:29:21,937 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\series\methods\__pycache__
+2026-04-13 02:29:21,940 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\scalar\interval\__pycache__
+2026-04-13 02:29:21,942 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\scalar\period\__pycache__
+2026-04-13 02:29:21,945 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\scalar\timedelta\__pycache__
+2026-04-13 02:29:21,950 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\scalar\timestamp\__pycache__
+2026-04-13 02:29:21,953 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\scalar\timestamp\methods\__pycache__
+2026-04-13 02:29:21,954 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\scalar\timedelta\methods\__pycache__
+2026-04-13 02:29:21,958 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\reshape\concat\__pycache__
+2026-04-13 02:29:21,962 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\reshape\merge\__pycache__
+2026-04-13 02:29:21,969 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\plotting\frame\__pycache__
+2026-04-13 02:29:21,973 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\excel\__pycache__
+2026-04-13 02:29:21,977 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\formats\__pycache__
+2026-04-13 02:29:21,985 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\json\__pycache__
+2026-04-13 02:29:21,991 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\parser\__pycache__
+2026-04-13 02:29:22,001 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\pytables\__pycache__
+2026-04-13 02:29:22,003 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\sas\__pycache__
+2026-04-13 02:29:22,005 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\xml\__pycache__
+2026-04-13 02:29:22,009 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\parser\common\__pycache__
+2026-04-13 02:29:22,010 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\parser\dtypes\__pycache__
+2026-04-13 02:29:22,017 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\parser\usecols\__pycache__
+2026-04-13 02:29:22,021 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\io\formats\style\__pycache__
+2026-04-13 02:29:22,023 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexing\interval\__pycache__
+2026-04-13 02:29:22,027 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexing\multiindex\__pycache__
+2026-04-13 02:29:22,035 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\base_class\__pycache__
+2026-04-13 02:29:22,038 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\categorical\__pycache__
+2026-04-13 02:29:22,041 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\datetimelike_\__pycache__
+2026-04-13 02:29:22,051 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\datetimes\__pycache__
+2026-04-13 02:29:22,055 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\interval\__pycache__
+2026-04-13 02:29:22,064 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\multi\__pycache__
+2026-04-13 02:29:22,069 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\numeric\__pycache__
+2026-04-13 02:29:22,070 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\object\__pycache__
+2026-04-13 02:29:22,074 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\period\__pycache__
+2026-04-13 02:29:22,076 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\ranges\__pycache__
+2026-04-13 02:29:22,079 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\string\__pycache__
+2026-04-13 02:29:22,085 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\timedeltas\__pycache__
+2026-04-13 02:29:22,087 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\timedeltas\methods\__pycache__
+2026-04-13 02:29:22,090 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\period\methods\__pycache__
+2026-04-13 02:29:22,103 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\indexes\datetimes\methods\__pycache__
+2026-04-13 02:29:22,105 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\groupby\aggregate\__pycache__
+2026-04-13 02:29:22,109 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\groupby\methods\__pycache__
+2026-04-13 02:29:22,110 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\groupby\transform\__pycache__
+2026-04-13 02:29:22,117 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\frame\constructors\__pycache__
+2026-04-13 02:29:22,122 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\frame\indexing\__pycache__
+2026-04-13 02:29:22,159 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\frame\methods\__pycache__
+2026-04-13 02:29:22,165 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\extension\array_with_attr\__pycache__
+2026-04-13 02:29:22,171 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\extension\base\__pycache__
+2026-04-13 02:29:22,172 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\extension\date\__pycache__
+2026-04-13 02:29:22,173 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\extension\decimal\__pycache__
+2026-04-13 02:29:22,174 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\extension\json\__pycache__
+2026-04-13 02:29:22,176 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\extension\list\__pycache__
+2026-04-13 02:29:22,177 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\extension\uuid\__pycache__
+2026-04-13 02:29:22,183 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\dtypes\cast\__pycache__
+2026-04-13 02:29:22,186 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\copy_view\index\__pycache__
+2026-04-13 02:29:22,191 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\boolean\__pycache__
+2026-04-13 02:29:22,201 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\categorical\__pycache__
+2026-04-13 02:29:22,203 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\datetimes\__pycache__
+2026-04-13 02:29:22,206 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\floating\__pycache__
+2026-04-13 02:29:22,209 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\integer\__pycache__
+2026-04-13 02:29:22,217 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\interval\__pycache__
+2026-04-13 02:29:22,220 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\masked\__pycache__
+2026-04-13 02:29:22,222 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\numpy_\__pycache__
+2026-04-13 02:29:22,224 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\period\__pycache__
+2026-04-13 02:29:22,231 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\sparse\__pycache__
+2026-04-13 02:29:22,235 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\string_\__pycache__
+2026-04-13 02:29:22,237 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\tests\arrays\timedeltas\__pycache__
+2026-04-13 02:29:22,241 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\plotting\_matplotlib\__pycache__
+2026-04-13 02:29:22,242 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\io\clipboard\__pycache__
+2026-04-13 02:29:22,250 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\io\excel\__pycache__
+2026-04-13 02:29:22,254 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\io\formats\__pycache__
+2026-04-13 02:29:22,255 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\io\json\__pycache__
+2026-04-13 02:29:22,257 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\io\parsers\__pycache__
+2026-04-13 02:29:22,258 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\io\sas\__pycache__
+2026-04-13 02:29:22,268 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\arrays\__pycache__
+2026-04-13 02:29:22,270 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\array_algos\__pycache__
+2026-04-13 02:29:22,272 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\computation\__pycache__
+2026-04-13 02:29:22,275 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\dtypes\__pycache__
+2026-04-13 02:29:22,281 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\groupby\__pycache__
+2026-04-13 02:29:22,286 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\indexers\__pycache__
+2026-04-13 02:29:22,289 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\indexes\__pycache__
+2026-04-13 02:29:22,292 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\interchange\__pycache__
+2026-04-13 02:29:22,296 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\internals\__pycache__
+2026-04-13 02:29:22,302 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\methods\__pycache__
+2026-04-13 02:29:22,304 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\ops\__pycache__
+2026-04-13 02:29:22,306 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\reshape\__pycache__
+2026-04-13 02:29:22,307 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\sparse\__pycache__
+2026-04-13 02:29:22,309 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\strings\__pycache__
+2026-04-13 02:29:22,313 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\tools\__pycache__
+2026-04-13 02:29:22,319 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\util\__pycache__
+2026-04-13 02:29:22,321 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\window\__pycache__
+2026-04-13 02:29:22,322 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\_numba\__pycache__
+2026-04-13 02:29:22,325 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\_numba\kernels\__pycache__
+2026-04-13 02:29:22,335 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\arrays\arrow\__pycache__
+2026-04-13 02:29:22,336 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\core\arrays\sparse\__pycache__
+2026-04-13 02:29:22,337 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\compat\numpy\__pycache__
+2026-04-13 02:29:22,338 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\api\executors\__pycache__
+2026-04-13 02:29:22,339 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\api\extensions\__pycache__
+2026-04-13 02:29:22,340 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\api\indexers\__pycache__
+2026-04-13 02:29:22,342 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\api\interchange\__pycache__
+2026-04-13 02:29:22,343 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\api\types\__pycache__
+2026-04-13 02:29:22,347 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\pandas\api\typing\__pycache__
+2026-04-13 02:29:22,353 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\packaging\licenses\__pycache__
+2026-04-13 02:29:22,356 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\char\__pycache__
+2026-04-13 02:29:22,366 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\core\__pycache__
+2026-04-13 02:29:22,368 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\ctypeslib\__pycache__
+2026-04-13 02:29:22,369 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\doc\__pycache__
+2026-04-13 02:29:22,372 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\f2py\__pycache__
+2026-04-13 02:29:22,373 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\fft\__pycache__
+2026-04-13 02:29:22,384 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\lib\__pycache__
+2026-04-13 02:29:22,385 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\linalg\__pycache__
+2026-04-13 02:29:22,387 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\ma\__pycache__
+2026-04-13 02:29:22,387 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\matrixlib\__pycache__
+2026-04-13 02:29:22,389 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\polynomial\__pycache__
+2026-04-13 02:29:22,391 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\random\__pycache__
+2026-04-13 02:29:22,391 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\rec\__pycache__
+2026-04-13 02:29:22,392 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\strings\__pycache__
+2026-04-13 02:29:22,393 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\testing\__pycache__
+2026-04-13 02:29:22,407 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\tests\__pycache__
+2026-04-13 02:29:22,410 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\typing\__pycache__
+2026-04-13 02:29:22,422 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\_core\__pycache__
+2026-04-13 02:29:22,424 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\_pyinstaller\__pycache__
+2026-04-13 02:29:22,426 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\_typing\__pycache__
+2026-04-13 02:29:22,430 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\_utils\__pycache__
+2026-04-13 02:29:22,437 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\_pyinstaller\tests\__pycache__
+2026-04-13 02:29:22,461 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\_core\tests\__pycache__
+2026-04-13 02:29:22,467 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\_core\tests\examples\cython\__pycache__
+2026-04-13 02:29:22,468 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\_core\tests\examples\limited_api\__pycache__
+2026-04-13 02:29:22,471 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\typing\tests\__pycache__
+2026-04-13 02:29:22,488 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\typing\tests\data\pass\__pycache__
+2026-04-13 02:29:22,491 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\testing\tests\__pycache__
+2026-04-13 02:29:22,492 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\testing\_private\__pycache__
+2026-04-13 02:29:22,501 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\random\tests\__pycache__
+2026-04-13 02:29:22,503 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\random\_examples\cffi\__pycache__
+2026-04-13 02:29:22,504 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\random\_examples\numba\__pycache__
+2026-04-13 02:29:22,505 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\random\tests\data\__pycache__
+2026-04-13 02:29:22,508 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\polynomial\tests\__pycache__
+2026-04-13 02:29:22,514 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\matrixlib\tests\__pycache__
+2026-04-13 02:29:22,519 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\ma\tests\__pycache__
+2026-04-13 02:29:22,521 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\linalg\tests\__pycache__
+2026-04-13 02:29:22,527 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\lib\tests\__pycache__
+2026-04-13 02:29:22,533 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\fft\tests\__pycache__
+2026-04-13 02:29:22,541 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\f2py\tests\__pycache__
+2026-04-13 02:29:22,543 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\numpy\f2py\_backends\__pycache__
+2026-04-13 02:29:22,552 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\library\__pycache__
+2026-04-13 02:29:22,553 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\live\__pycache__
+2026-04-13 02:29:22,554 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\stats\__pycache__
+2026-04-13 02:29:22,588 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\stats\endpoints\__pycache__
+2026-04-13 02:29:22,590 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\stats\library\__pycache__
+2026-04-13 02:29:22,591 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\stats\static\__pycache__
+2026-04-13 02:29:22,593 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\stats\endpoints\_expected_data\__pycache__
+2026-04-13 02:29:22,601 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\stats\endpoints\_parsers\__pycache__
+2026-04-13 02:29:22,602 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\live\nba\__pycache__
+2026-04-13 02:29:22,605 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\live\nba\endpoints\__pycache__
+2026-04-13 02:29:22,606 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\live\nba\library\__pycache__
+2026-04-13 02:29:22,607 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\nba_api\library\debug\__pycache__
+2026-04-13 02:29:22,612 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\mpl_toolkits\axes_grid1\__pycache__
+2026-04-13 02:29:22,617 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\mpl_toolkits\axisartist\__pycache__
+2026-04-13 02:29:22,619 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\mpl_toolkits\mplot3d\__pycache__
+2026-04-13 02:29:22,624 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\mpl_toolkits\mplot3d\tests\__pycache__
+2026-04-13 02:29:22,627 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\mpl_toolkits\axisartist\tests\__pycache__
+2026-04-13 02:29:22,634 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\mpl_toolkits\axes_grid1\tests\__pycache__
+2026-04-13 02:29:22,637 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\axes\__pycache__
+2026-04-13 02:29:22,650 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\backends\__pycache__
+2026-04-13 02:29:22,652 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\projections\__pycache__
+2026-04-13 02:29:22,655 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\sphinxext\__pycache__
+2026-04-13 02:29:22,657 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\style\__pycache__
+2026-04-13 02:29:22,660 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\testing\__pycache__
+2026-04-13 02:29:22,692 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\tests\__pycache__
+2026-04-13 02:29:22,695 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\tri\__pycache__
+2026-04-13 02:29:22,698 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\_api\__pycache__
+2026-04-13 02:29:22,703 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\testing\jpl_units\__pycache__
+2026-04-13 02:29:22,710 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\matplotlib\backends\qt_editor\__pycache__
+2026-04-13 02:29:22,718 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\joblib\externals\__pycache__
+2026-04-13 02:29:22,726 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\joblib\test\__pycache__
+2026-04-13 02:29:22,728 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\joblib\test\data\__pycache__
+2026-04-13 02:29:22,735 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\joblib\externals\cloudpickle\__pycache__
+2026-04-13 02:29:22,737 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\joblib\externals\loky\__pycache__
+2026-04-13 02:29:22,740 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\joblib\externals\loky\backend\__pycache__
+2026-04-13 02:29:22,749 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\cffLib\__pycache__
+2026-04-13 02:29:22,753 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\colorLib\__pycache__
+2026-04-13 02:29:22,754 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\config\__pycache__
+2026-04-13 02:29:22,757 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\cu2qu\__pycache__
+2026-04-13 02:29:22,759 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\designspaceLib\__pycache__
+2026-04-13 02:29:22,766 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\diff\__pycache__
+2026-04-13 02:29:22,770 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\encodings\__pycache__
+2026-04-13 02:29:22,773 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\feaLib\__pycache__
+2026-04-13 02:29:22,777 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\merge\__pycache__
+2026-04-13 02:29:22,792 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\misc\__pycache__
+2026-04-13 02:29:22,793 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\mtiLib\__pycache__
+2026-04-13 02:29:22,800 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\otlLib\__pycache__
+2026-04-13 02:29:22,810 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\pens\__pycache__
+2026-04-13 02:29:22,817 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\qu2cu\__pycache__
+2026-04-13 02:29:22,820 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\subset\__pycache__
+2026-04-13 02:29:22,821 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\svgLib\__pycache__
+2026-04-13 02:29:22,822 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\t1Lib\__pycache__
+2026-04-13 02:29:22,825 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\ttLib\__pycache__
+2026-04-13 02:29:22,835 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\ufoLib\__pycache__
+2026-04-13 02:29:22,837 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\unicodedata\__pycache__
+2026-04-13 02:29:22,842 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\varLib\__pycache__
+2026-04-13 02:29:22,849 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\voltLib\__pycache__
+2026-04-13 02:29:22,853 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\varLib\avar\__pycache__
+2026-04-13 02:29:22,855 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\varLib\instancer\__pycache__
+2026-04-13 02:29:22,890 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\ttLib\tables\__pycache__
+2026-04-13 02:29:22,893 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\svgLib\path\__pycache__
+2026-04-13 02:29:22,897 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\otlLib\optimize\__pycache__
+2026-04-13 02:29:22,901 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\misc\filesystem\__pycache__
+2026-04-13 02:29:22,902 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\fontTools\misc\plistlib\__pycache__
+2026-04-13 02:29:22,904 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\dateutil\parser\__pycache__
+2026-04-13 02:29:22,906 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\dateutil\tz\__pycache__
+2026-04-13 02:29:22,908 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\dateutil\zoneinfo\__pycache__
+2026-04-13 02:29:22,913 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\contourpy\util\__pycache__
+2026-04-13 02:29:22,920 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\colorama\tests\__pycache__
+2026-04-13 02:29:22,922 [INFO]   🗑️ حذف: D:\SHARP\.venv\Lib\site-packages\charset_normalizer\cli\__pycache__
+2026-04-13 02:29:23,139 [INFO] ✅ تم تنظيف 1187 ملف/مجلد
+2026-04-13 02:29:23,139 [INFO] 
+▶️ بدء: التقرير الأسبوعي
+2026-04-13 02:29:23,139 [INFO] 
+2026-04-13 02:29:23,140 [INFO] ==================================================
+2026-04-13 02:29:23,140 [INFO] 📋 الخطوة 8: التقرير الأسبوعي
+2026-04-13 02:29:23,140 [INFO] ==================================================
+2026-04-13 02:29:23,142 [INFO] ✅ التقرير الأسبوعي محفوظ: D:\SHARP\results\weekly_reports\weekly_report_2026-W15.json
+2026-04-13 02:29:23,142 [INFO]   📊 ملفات البيانات: 2
+2026-04-13 02:29:23,142 [INFO]   💿 حجم البيانات: 6.58 MB
+2026-04-13 02:29:23,142 [INFO]   🧠 الموديلات: ['nba_model.pkl']
+2026-04-13 02:29:23,143 [INFO] 
+2026-04-13 02:29:23,143 [INFO] ============================================================
+2026-04-13 02:29:23,143 [INFO] 📋 ملخص التشغيل الأسبوعي
+2026-04-13 02:29:23,143 [INFO] ============================================================
+2026-04-13 02:29:23,145 [INFO]   ✅ نسخ احتياطي للموديلات
+2026-04-13 02:29:23,146 [INFO]   ❌ جلب البيانات التاريخية
+2026-04-13 02:29:23,146 [INFO]   ✅ هندسة الخصائص
+2026-04-13 02:29:23,146 [INFO]   ✅ إعادة تدريب الموديل
+2026-04-13 02:29:23,146 [INFO]   ✅ اختبار الأداء
+2026-04-13 02:29:23,147 [INFO]   ✅ تقييم التوقعات
+2026-04-13 02:29:23,147 [INFO]   ✅ تنظيف الملفات
+2026-04-13 02:29:23,147 [INFO]   ✅ التقرير الأسبوعي
+2026-04-13 02:29:23,148 [INFO]   ⏱️ الوقت: 1052.9 ثانية (17.5 دقيقة)
+2026-04-13 02:29:23,148 [INFO] ============================================================
+2026-04-13 02:29:23,148 [INFO] 
+🏁 النتيجة: 7/8 خطوة نجحت
+2026-04-13 02:34:05,313 | INFO     | ===========================================================================
+2026-04-13 02:34:05,313 | INFO     | SHARP Weekly Retraining Pipeline Started
+2026-04-13 02:34:05,313 | INFO     | ===========================================================================
+2026-04-13 02:34:05,314 | INFO     | Phase 1 - Model Backup
+2026-04-13 02:34:05,319 | INFO     |   [SUCCESS] Models backed up to models_2026-W15
+2026-04-13 02:34:05,320 | INFO     | Phase 2 - Full Model Retraining
+2026-04-13 02:35:58,913 | INFO     |   [SUCCESS] Model retrained successfully
+2026-04-13 02:35:58,913 | INFO     | Phase 3 - Comprehensive Backtesting
+2026-04-13 02:45:16,462 | INFO     |   [SUCCESS] Backtesting completed
+2026-04-13 02:45:16,463 | INFO     | Phase 4 - System Cleanup
+2026-04-13 02:45:16,882 | INFO     |   [SUCCESS] Cleanup completed
+2026-04-13 02:45:16,882 | INFO     | ===========================================================================
+2026-04-13 02:45:16,883 | INFO     | WEEKLY PIPELINE COMPLETED | Duration: 11.2 minutes
+2026-04-13 02:45:16,883 | INFO     | ===========================================================================
+2026-04-13 03:27:37,785 | INFO     | ======================================================================
+2026-04-13 03:27:37,786 | INFO     | SHARP Weekly Pipeline | 2026-W15 | 2026-04-13
+2026-04-13 03:27:37,786 | INFO     | ======================================================================
+2026-04-13 03:27:37,786 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:27:37,786 | INFO     | PHASE 1 | Model Backup
+2026-04-13 03:27:37,787 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:27:37,794 | INFO     |   [SUCCESS] 1 model files backed up to models_2026-W15
+2026-04-13 03:27:37,796 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:27:37,797 | INFO     | PHASE 2 | Historical Data Update
+2026-04-13 03:27:37,797 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:29:18,909 | INFO     |   | 
+2026-04-13 03:29:18,910 | INFO     |   | ==================================================
+2026-04-13 03:29:18,911 | INFO     |   |  Data Summary:
+2026-04-13 03:29:18,912 | INFO     |   | ==================================================
+2026-04-13 03:29:18,912 | INFO     |   | Total games: 9509
+2026-04-13 03:29:18,912 | INFO     |   | Time range: 2018-10-16 00:00:00 -> 2026-04-12 00:00:00
+2026-04-13 03:29:18,913 | INFO     |   | Number of teams: 30
+2026-04-13 03:29:18,913 | INFO     |   | 
+2026-04-13 03:29:18,913 | INFO     |   | Sample data:
+2026-04-13 03:29:18,913 | INFO     |   |    GAME_DATE TEAM_HOME TEAM_AWAY  PTS_HOME  PTS_AWAY
+2026-04-13 03:29:18,914 | INFO     |   | 0 2018-10-16       GSW       OKC       108       100
+2026-04-13 03:29:18,914 | INFO     |   | 1 2018-10-16       BOS       PHI       105        87
+2026-04-13 03:29:18,914 | INFO     |   | 2 2018-10-17       IND       MEM       111        83
+2026-04-13 03:29:18,914 | INFO     |   | 3 2018-10-17       SAS       MIN       112       108
+2026-04-13 03:29:18,915 | INFO     |   | 4 2018-10-17       PHX       DAL       121       100
+2026-04-13 03:29:18,915 | INFO     |   | 5 2018-10-17       HOU       NOP       112       131
+2026-04-13 03:29:18,915 | INFO     |   | 6 2018-10-17       TOR       CLE       116       104
+2026-04-13 03:29:18,915 | INFO     |   | 7 2018-10-17       CHA       MIL       112       113
+2026-04-13 03:29:18,916 | INFO     |   | 8 2018-10-17       NYK       ATL       126       107
+2026-04-13 03:29:18,916 | INFO     |   | 9 2018-10-17       LAC       DEN        98       107
+2026-04-13 03:29:18,916 | INFO     |   [SUCCESS] data_fetcher.py
+2026-04-13 03:29:18,917 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:29:18,917 | INFO     | PHASE 3 | Full Feature Engineering
+2026-04-13 03:29:18,917 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:30:12,342 | INFO     |   | INJURY_IMPACT_AWAY           float64
+2026-04-13 03:30:12,343 | INFO     |   | HOME_COURT                     int64
+2026-04-13 03:30:12,343 | INFO     |   | Length: 112, dtype: object
+2026-04-13 03:30:12,343 | INFO     |   | 
+2026-04-13 03:30:12,343 | INFO     |   |  Features saved to D:\SHARP\data\features.csv
+2026-04-13 03:30:12,344 | INFO     |   | 
+2026-04-13 03:30:12,344 | INFO     |   |  Sample Features:
+2026-04-13 03:30:12,344 | INFO     |   |    GAME_DATE TEAM_HOME TEAM_AWAY  ...  DAYS_REST_HOME  DAYS_REST_AWAY  HOME_WIN
+2026-04-13 03:30:12,344 | INFO     |   | 0 2018-10-16       GSW       OKC  ...             3.0             3.0         1
+2026-04-13 03:30:12,345 | INFO     |   | 1 2018-10-16       BOS       PHI  ...             3.0             3.0         1
+2026-04-13 03:30:12,345 | INFO     |   | 2 2018-10-17       IND       MEM  ...             3.0             3.0         1
+2026-04-13 03:30:12,345 | INFO     |   | 3 2018-10-17       SAS       MIN  ...             3.0             3.0         1
+2026-04-13 03:30:12,345 | INFO     |   | 4 2018-10-17       PHX       DAL  ...             3.0             3.0         1
+2026-04-13 03:30:12,346 | INFO     |   | 5 2018-10-17       HOU       NOP  ...             3.0             3.0         0
+2026-04-13 03:30:12,346 | INFO     |   | 6 2018-10-17       TOR       CLE  ...             3.0             3.0         1
+2026-04-13 03:30:12,346 | INFO     |   | 7 2018-10-17       CHA       MIL  ...             3.0             3.0         0
+2026-04-13 03:30:12,346 | INFO     |   | 8 2018-10-17       NYK       ATL  ...             3.0             3.0         1
+2026-04-13 03:30:12,346 | INFO     |   | 9 2018-10-17       LAC       DEN  ...             3.0             3.0         0
+2026-04-13 03:30:12,347 | INFO     |   | 
+2026-04-13 03:30:12,347 | INFO     |   | [10 rows x 8 columns]
+2026-04-13 03:30:12,347 | INFO     |   [SUCCESS] feature_engineer.py
+2026-04-13 03:30:12,347 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:30:12,348 | INFO     | PHASE 4 | Model Retraining
+2026-04-13 03:30:12,348 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:33:16,951 | INFO     |   | RandomForest:
+2026-04-13 03:33:16,952 | INFO     |   |    Accuracy: 0.6635
+2026-04-13 03:33:16,952 | INFO     |   |    Log Loss: 0.6089
+2026-04-13 03:33:16,952 | INFO     |   |    AUC: 0.7280
+2026-04-13 03:33:16,953 | INFO     |   | 
+2026-04-13 03:33:16,953 | INFO     |   | GradientBoosting:
+2026-04-13 03:33:16,953 | INFO     |   |    Accuracy: 0.6635
+2026-04-13 03:33:16,954 | INFO     |   |    Log Loss: 0.6148
+2026-04-13 03:33:16,955 | INFO     |   |    AUC: 0.7154
+2026-04-13 03:33:16,956 | INFO     |   | 
+2026-04-13 03:33:16,956 | INFO     |   | LogisticRegression:
+2026-04-13 03:33:16,956 | INFO     |   |    Accuracy: 0.6793
+2026-04-13 03:33:16,956 | INFO     |   |    Log Loss: 0.6003
+2026-04-13 03:33:16,957 | INFO     |   |    AUC: 0.7354
+2026-04-13 03:33:16,957 | INFO     |   | 
+2026-04-13 03:33:16,957 | INFO     |   | Model saved to D:\SHARP\models\nba_model.pkl
+2026-04-13 03:33:16,957 | INFO     |   | 
+2026-04-13 03:33:16,958 | INFO     |   | ==================================================
+2026-04-13 03:33:16,958 | INFO     |   | [OK] Training completed successfully!
+2026-04-13 03:33:16,958 | INFO     |   | ==================================================
+2026-04-13 03:33:16,959 | INFO     |   [SUCCESS] model.py
+2026-04-13 03:33:16,959 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:33:16,959 | INFO     | PHASE 5 | Backtesting
+2026-04-13 03:33:16,959 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:33:24,869 | INFO     |   | 🏀 Starting historical performance testing (LEAKAGE-FREE v3)...
+2026-04-13 03:33:24,869 | INFO     |   | 
+2026-04-13 03:33:24,869 | INFO     |   | ✅ Loaded 9509 games from raw_games.csv
+2026-04-13 03:33:24,870 | INFO     |   | 
+2026-04-13 03:33:24,870 | INFO     |   | ✅ Model loaded
+2026-04-13 03:33:24,870 | INFO     |   | 
+2026-04-13 03:33:24,870 | INFO     |   | ============================================================
+2026-04-13 03:33:24,870 | INFO     |   | 🔄 Run Walk-Forward Validation? (y/n): 
+2026-04-13 03:33:24,871 | INFO     |   | ✅ Complete!
+2026-04-13 03:33:24,871 | INFO     |   [SUCCESS] backtester.py
+2026-04-13 03:33:24,871 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:33:24,871 | INFO     | PHASE 6 | Prediction Accuracy Evaluation
+2026-04-13 03:33:24,871 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:33:26,504 | INFO     |   | 
+2026-04-13 03:33:26,504 | INFO     |   | ============================================================
+2026-04-13 03:33:26,505 | INFO     |   |  Top 5 Best Windows (by accuracy)
+2026-04-13 03:33:26,505 | INFO     |   | ============================================================
+2026-04-13 03:33:26,505 | INFO     |   |  window  accuracy  log_loss      auc
+2026-04-13 03:33:26,505 | INFO     |   |     118  0.773333  0.514236 0.821403
+2026-04-13 03:33:26,506 | INFO     |   |     117  0.740000  0.540595 0.787593
+2026-04-13 03:33:26,506 | INFO     |   |     116  0.733333  0.538365 0.823761
+2026-04-13 03:33:26,506 | INFO     |   |     103  0.720000  0.586511 0.768724
+2026-04-13 03:33:26,506 | INFO     |   |      13  0.713333  0.565965 0.790184
+2026-04-13 03:33:26,507 | INFO     |   | 
+2026-04-13 03:33:26,507 | INFO     |   | ============================================================
+2026-04-13 03:33:26,507 | INFO     |   |  Bottom 5 Worst Windows (by accuracy)
+2026-04-13 03:33:26,507 | INFO     |   | ============================================================
+2026-04-13 03:33:26,507 | INFO     |   |  window  accuracy  log_loss      auc
+2026-04-13 03:33:26,508 | INFO     |   |      25  0.520000  0.714683 0.589410
+2026-04-13 03:33:26,508 | INFO     |   |      22  0.533333  0.774196 0.543981
+2026-04-13 03:33:26,508 | INFO     |   |      57  0.533333  0.706536 0.556852
+2026-04-13 03:33:26,508 | INFO     |   |      29  0.546667  0.677250 0.592893
+2026-04-13 03:33:26,508 | INFO     |   |     109  0.553333  0.699537 0.597500
+2026-04-13 03:33:26,509 | INFO     |   [SUCCESS] analyze_results.py
+2026-04-13 03:33:26,509 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:33:26,509 | INFO     | PHASE 7 | System Cleanup
+2026-04-13 03:33:26,509 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:33:27,571 | INFO     |   [SUCCESS] Cleaned 180 items
+2026-04-13 03:33:27,571 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:33:27,572 | INFO     | PHASE 8 | Weekly Report Generation
+2026-04-13 03:33:27,572 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:33:27,573 | INFO     |   [SUCCESS] Report: weekly_report_2026-W15.json
+2026-04-13 03:33:27,573 | INFO     |   Models: 1
+2026-04-13 03:33:27,574 | INFO     |   Data Size: 10.47 MB
+2026-04-13 03:33:27,574 | INFO     | 
+2026-04-13 03:33:27,574 | INFO     | ======================================================================
+2026-04-13 03:33:27,575 | INFO     | WEEKLY PIPELINE SUMMARY
+2026-04-13 03:33:27,575 | INFO     | ======================================================================
+2026-04-13 03:33:27,575 | INFO     |     [OK]  Model Backup: SUCCESS
+2026-04-13 03:33:27,575 | INFO     |     [OK]  Historical Data Update: SUCCESS
+2026-04-13 03:33:27,576 | INFO     |     [OK]  Feature Engineering: SUCCESS
+2026-04-13 03:33:27,576 | INFO     |     [OK]  Model Retraining: SUCCESS
+2026-04-13 03:33:27,579 | INFO     |     [OK]  Backtesting: SUCCESS
+2026-04-13 03:33:27,585 | INFO     |     [OK]  Accuracy Evaluation: SUCCESS
+2026-04-13 03:33:27,586 | INFO     |     [OK]  System Cleanup: SUCCESS
+2026-04-13 03:33:27,592 | INFO     |     [OK]  Report Generation: SUCCESS
+2026-04-13 03:33:27,606 | INFO     | ----------------------------------------------------------------------
+2026-04-13 03:33:27,608 | INFO     |   Phases: 8/8 succeeded
+2026-04-13 03:33:27,609 | INFO     |   Duration: 349.8s (5.8 min)
+2026-04-13 03:33:27,609 | INFO     | ======================================================================
+2026-04-13 03:39:58,228 | data_fetcher.py:
+ Starting NBA data fetch...
+
+ This process may take 10-30 minutes
+ Go get some coffee!
+
+ Fetching season 2018-19 data...
+[OK] Fetched 1230 games from season 2018-19
+ Fetching season 2019-20 data...
+[OK] Fetched 1059 games from season 2019-20
+ Fetching season 2020-21 data...
+[OK] Fetched 1080 games from season 2020-21
+ Fetching season 2021-22 data...
+[OK] Fetched 1230 games from season 2021-22
+ Fetching season 2022-23 data...
+[OK] Fetched 1230 games from season 2022-23
+ Fetching season 2023-24 data...
+[OK] Fetched 1230 games from season 2023-24
+ Fetching season 2024-25 data...
+[OK] Fetched 1225 games from season 2024-25
+ Fetching season 2025-26 data...
+[OK] Fetched 1225 games from season 2025-26
+
+ Saved 9509 games to D:\SHARP\data\raw_games.csv
+
+==================================================
+ Data Summary:
+==================================================
+Total games: 9509
+Time range: 2018-10-16 00:00:00 -> 2026-04-12 00:00:00
+Number of teams: 30
+
+Sample data:
+   GAME_DATE TEAM_HOME TEAM_AWAY  PTS_HOME  PTS_AWAY
+0 2018-10-16       GSW       OKC       108       100
+1 2018-10-16       BOS       PHI       105        87
+2 2018-10-17       IND       MEM       111        83
+3 2018-10-17       SAS       MIN       112       108
+4 2018-10-17       PHX       DAL       121       100
+5 2018-10-17       HOU       NOP       112       131
+6 2018-10-17       TOR       CLE       116       104
+7 2018-10-17       CHA       MIL       112       113
+8 2018-10-17       NYK       ATL       126       107
+9 2018-10-17       LAC       DEN        98       107
+
+2026-04-13 03:40:55,196 | feature_engineer.py:
+ Starting data processing...
+
+ Loaded 9509 games
+
+
+ Starting feature engineering...
+
+Converting numeric columns to proper types...
+
+ Data Types After Conversion:
+PTS_HOME             int64
+PTS_AWAY             int64
+FG_PCT_HOME        float64
+FG_PCT_AWAY        float64
+FG3_PCT_HOME       float64
+FG3_PCT_AWAY       float64
+FT_PCT_HOME        float64
+FT_PCT_AWAY        float64
+REB_HOME             int64
+REB_AWAY             int64
+AST_HOME             int64
+AST_AWAY             int64
+TOV_HOME             int64
+TOV_AWAY             int64
+PLUS_MINUS_HOME    float64
+PLUS_MINUS_AWAY    float64
+dtype: object
+
+Calculating rest days...
+Columns after rest days: 36
+Calculating rolling averages (windows: [3, 5, 10, 15]) — leakage-free mode...
+  → Using 8 stats: ['PTS', 'FG_PCT', 'FG3_PCT', 'FT_PCT', 'REB', 'AST', 'TOV', 'PLUS_MINUS']
+Columns after rolling averages: 100
+Calculating Elo ratings...
+Columns after Elo ratings: 103
+Calculating lineup stability...
+Columns after lineup stability: 105
+Calculating team momentum and psychological factors...
+Columns before step: 105
+Calculating team momentum...
+Momentum factors added
+Columns after step: 107
+Calculating psychological factors...
+Psychology factors added
+Columns after step: 109
+Calculating injury impact factors...
+Injury impact factors added
+Columns after step: 111
+[OK] No rows dropped — all 9509 games retained
+
+[OK] Feature engineering completed — Final rows: 9509
+
+[OK] Final dtypes check:
+GAME_ID                        int64
+GAME_DATE             datetime64[us]
+TEAM_ID_HOME                   int64
+TEAM_ID_AWAY                   int64
+TEAM_HOME                        str
+                           ...      
+PSYCHOLOGY_HOME              float64
+PSYCHOLOGY_AWAY              float64
+INJURY_IMPACT_HOME           float64
+INJURY_IMPACT_AWAY           float64
+HOME_COURT                     int64
+Length: 112, dtype: object
+
+ Features saved to D:\SHARP\data\features.csv
+
+ Sample Features:
+   GAME_DATE TEAM_HOME TEAM_AWAY  ...  DAYS_REST_HOME  DAYS_REST_AWAY  HOME_WIN
+0 2018-10-16       GSW       OKC  ...             3.0             3.0         1
+1 2018-10-16       BOS       PHI  ...             3.0             3.0         1
+2 2018-10-17       IND       MEM  ...             3.0             3.0         1
+3 2018-10-17       SAS       MIN  ...             3.0             3.0         1
+4 2018-10-17       PHX       DAL  ...             3.0             3.0         1
+5 2018-10-17       HOU       NOP  ...             3.0             3.0         0
+6 2018-10-17       TOR       CLE  ...             3.0             3.0         1
+7 2018-10-17       CHA       MIL  ...             3.0             3.0         0
+8 2018-10-17       NYK       ATL  ...             3.0             3.0         1
+9 2018-10-17       LAC       DEN  ...             3.0             3.0         0
+
+[10 rows x 8 columns]
+
+2026-04-13 03:43:11,498 | model.py:
+ Starting AI model training...
+
+Loaded 9509 games
+
+Number of features: 80
+Training data: 7607 games
+Test data: 1902 games
+
+Starting model training...
+
+Training XGBoost...
+   + CV Accuracy: 0.6248 (±0.0103)
+Training LightGBM...
+   + CV Accuracy: 0.6270 (±0.0125)
+Training RandomForest...
+   + CV Accuracy: 0.6346 (±0.0097)
+Training GradientBoosting...
+   + CV Accuracy: 0.6238 (±0.0138)
+Training LogisticRegression...
+   + CV Accuracy: 0.6278 (±0.0089)
+
+Best model: RandomForest
+
+Evaluating models on test data...
+
+XGBoost:
+   Accuracy: 0.6667
+   Log Loss: 0.6125
+   AUC: 0.7187
+
+LightGBM:
+   Accuracy: 0.6635
+   Log Loss: 0.6165
+   AUC: 0.7133
+
+RandomForest:
+   Accuracy: 0.6646
+   Log Loss: 0.6071
+   AUC: 0.7304
+
+GradientBoosting:
+   Accuracy: 0.6656
+   Log Loss: 0.6126
+   AUC: 0.7183
+
+LogisticRegression:
+   Accuracy: 0.6803
+   Log Loss: 0.5987
+   AUC: 0.7370
+
+Model saved to D:\SHARP\models\nba_model.pkl
+
+==================================================
+[OK] Training completed successfully!
+==================================================
+
+2026-04-13 04:13:11,516 | backtester.py timeout
